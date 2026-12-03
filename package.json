@@ -7,7 +7,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "fixtures": "tsx schemas/fixtures/build.ts",
-    "check": "tsx pipeline/cli.ts"
+    "check": "tsx pipeline/cli.ts",
+    "eval:stance": "tsx eval/stance.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",

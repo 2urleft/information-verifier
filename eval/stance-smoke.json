@@ -1,0 +1,74 @@
+[
+  {
+    "id": "support-wait-time",
+    "claim": "The clinic pilot reduced average waiting times to nine minutes.",
+    "expected": "supports",
+    "passages": [{ "id": "p1", "text": "During the clinic pilot, the recorded mean waiting time fell to nine minutes." }]
+  },
+  {
+    "id": "contradict-wait-time",
+    "claim": "The clinic pilot reduced average waiting times to nine minutes.",
+    "expected": "contradicts",
+    "passages": [{ "id": "p1", "text": "During the clinic pilot, the recorded mean waiting time was nineteen minutes, not nine minutes." }]
+  },
+  {
+    "id": "partial-all-districts",
+    "claim": "The clinic pilot reduced waiting times in every district.",
+    "expected": "partially_supports",
+    "passages": [{ "id": "p1", "text": "Waiting times fell in three of the five districts included in the pilot." }]
+  },
+  {
+    "id": "support-clinics-opened",
+    "claim": "The city opened twelve neighbourhood clinics in 2024.",
+    "expected": "supports",
+    "passages": [{ "id": "p1", "text": "The city's 2024 annual report records the opening of twelve neighbourhood clinics." }]
+  },
+  {
+    "id": "does-not-address-tourism-jobs",
+    "claim": "Local tourism supports roughly 30000 jobs.",
+    "expected": "does_not_address",
+    "passages": [{ "id": "p1", "text": "The lake is a freshwater body formed by glacial activity during the last ice age." }]
+  },
+  {
+    "id": "support-population-change",
+    "claim": "The town's population increased by twelve percent between 2010 and 2020.",
+    "expected": "supports",
+    "passages": [{ "id": "p1", "text": "Census results show that the town's population grew by 12 percent from 2010 to 2020." }]
+  },
+  {
+    "id": "contradict-ice-cover",
+    "claim": "The lake's winter ice-cover duration declined between 1990 and 2020.",
+    "expected": "contradicts",
+    "passages": [{ "id": "p1", "text": "Measurements show that average winter ice-cover duration increased between 1990 and 2020." }]
+  },
+  {
+    "id": "does-not-address-vaccine-effect",
+    "claim": "The vaccine reduced hospital admissions by twenty percent.",
+    "expected": "does_not_address",
+    "passages": [{ "id": "p1", "text": "The hospital opened a new outpatient wing in September and expanded its parking area." }]
+  },
+  {
+    "id": "partial-river-cleanup",
+    "claim": "The river cleanup restored water quality and fish populations.",
+    "expected": "partially_supports",
+    "passages": [{ "id": "p1", "text": "After the cleanup, surveys recorded the return of two fish species; the report did not measure water quality." }]
+  },
+  {
+    "id": "support-publication-year",
+    "claim": "The article was first published in 2010.",
+    "expected": "supports",
+    "passages": [{ "id": "p1", "text": "This article was originally published on 14 June 2010." }]
+  },
+  {
+    "id": "contradict-shipping-costs",
+    "claim": "Shipping costs fell sharply during the last decade.",
+    "expected": "contradicts",
+    "passages": [{ "id": "p1", "text": "The index rose steadily throughout the last decade, indicating a substantial increase in shipping costs." }]
+  },
+  {
+    "id": "does-not-address-employment",
+    "claim": "The project created 500 permanent jobs.",
+    "expected": "does_not_address",
+    "passages": [{ "id": "p1", "text": "The project began construction in April and is scheduled to open to visitors next spring." }]
+  }
+]
