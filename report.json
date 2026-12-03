@@ -1,0 +1,180 @@
+﻿{
+  "id": "report-f6074885-309c-42a3-9d53-9ee8c920edaa",
+  "inputText": "Lake Veridian is the deepest lake in the Aldermark region, reaching 412 metres [1]. Its water level has risen by about 8 centimetres per decade since 1960 [2]. Local tourism supports roughly 30,000 jobs [3]. Many visitors consider it the most beautiful lake in the region. Fishing quotas were abolished in 2015.\r\n\r\nReferences\r\n[1] https://stats.example.gov/lakes/veridian\r\n[2] https://journal.example.org/articles/veridian-levels\r\n[3] https://blog.example.com/veridian-jobs",
+  "createdAt": "2026-12-03T11:16:26.502Z",
+  "mode": "citation",
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "Lake Veridian is the deepest lake in the Aldermark region, reaching 412 metres",
+      "span": {
+        "start": 0,
+        "end": 78
+      },
+      "checkable": true,
+      "topic": "unclear",
+      "topicOverride": null,
+      "citations": [
+        {
+          "id": "claim-1-c1",
+          "raw": "[1]",
+          "url": "https://stats.example.gov/lakes/veridian",
+          "doi": null,
+          "fetch": {
+            "status": "not_found",
+            "httpStatus": null,
+            "finalUrl": "https://stats.example.gov/lakes/veridian",
+            "detail": "dns_not_found"
+          },
+          "source": {
+            "domain": "stats.example.gov",
+            "tier": "unrated",
+            "tierStatus": "none",
+            "ratedBy": null,
+            "category": null,
+            "topics": [],
+            "signals": []
+          },
+          "passages": [],
+          "outcome": "citation_not_found",
+          "quote": null
+        }
+      ],
+      "verdict": "insufficient_evidence",
+      "reasonCodes": [
+        "CITATION_NOT_FOUND"
+      ]
+    },
+    {
+      "id": "claim-2",
+      "text": "Its water level has risen by about 8 centimetres per decade since 1960",
+      "span": {
+        "start": 84,
+        "end": 154
+      },
+      "checkable": true,
+      "topic": "unclear",
+      "topicOverride": null,
+      "citations": [
+        {
+          "id": "claim-2-c2",
+          "raw": "[2]",
+          "url": "https://journal.example.org/articles/veridian-levels",
+          "doi": null,
+          "fetch": {
+            "status": "not_found",
+            "httpStatus": null,
+            "finalUrl": "https://journal.example.org/articles/veridian-levels",
+            "detail": "dns_not_found"
+          },
+          "source": {
+            "domain": "journal.example.org",
+            "tier": "unrated",
+            "tierStatus": "none",
+            "ratedBy": null,
+            "category": null,
+            "topics": [],
+            "signals": []
+          },
+          "passages": [],
+          "outcome": "citation_not_found",
+          "quote": null
+        }
+      ],
+      "verdict": "insufficient_evidence",
+      "reasonCodes": [
+        "CITATION_NOT_FOUND"
+      ]
+    },
+    {
+      "id": "claim-3",
+      "text": "Local tourism supports roughly 30,000 jobs",
+      "span": {
+        "start": 160,
+        "end": 202
+      },
+      "checkable": true,
+      "topic": "unclear",
+      "topicOverride": null,
+      "citations": [
+        {
+          "id": "claim-3-c3",
+          "raw": "[3]",
+          "url": "https://blog.example.com/veridian-jobs",
+          "doi": null,
+          "fetch": {
+            "status": "not_found",
+            "httpStatus": null,
+            "finalUrl": "https://blog.example.com/veridian-jobs",
+            "detail": "dns_not_found"
+          },
+          "source": {
+            "domain": "blog.example.com",
+            "tier": "unrated",
+            "tierStatus": "none",
+            "ratedBy": null,
+            "category": null,
+            "topics": [],
+            "signals": []
+          },
+          "passages": [],
+          "outcome": "citation_not_found",
+          "quote": null
+        }
+      ],
+      "verdict": "insufficient_evidence",
+      "reasonCodes": [
+        "CITATION_NOT_FOUND"
+      ]
+    },
+    {
+      "id": "claim-4",
+      "text": "Many visitors consider it the most beautiful lake in the region.",
+      "span": {
+        "start": 208,
+        "end": 272
+      },
+      "checkable": false,
+      "topic": "unclear",
+      "topicOverride": null,
+      "citations": [],
+      "verdict": "not_checkable",
+      "reasonCodes": []
+    },
+    {
+      "id": "claim-5",
+      "text": "Fishing quotas were abolished in 2015.",
+      "span": {
+        "start": 273,
+        "end": 311
+      },
+      "checkable": true,
+      "topic": "unclear",
+      "topicOverride": null,
+      "citations": [],
+      "verdict": "insufficient_evidence",
+      "reasonCodes": [
+        "NO_CITATION"
+      ]
+    }
+  ],
+  "headline": {
+    "counts": {
+      "supported": 0,
+      "contradicted": 0,
+      "mixed": 0,
+      "insufficient_evidence": 4,
+      "not_checkable": 1
+    },
+    "text": "5 claims checked: 4 insufficient evidence, 1 not checkable."
+  },
+  "meta": {
+    "schemaVersion": 1,
+    "pipelineVersion": "0.1.0-t04-t05",
+    "stubbedStages": [
+      "stance",
+      "credibility",
+      "topic"
+    ]
+  }
+}

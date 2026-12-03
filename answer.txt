@@ -1,0 +1,6 @@
+Lake Veridian is the deepest lake in the Aldermark region, reaching 412 metres [1]. Its water level has risen by about 8 centimetres per decade since 1960 [2]. Local tourism supports roughly 30,000 jobs [3]. Many visitors consider it the most beautiful lake in the region. Fishing quotas were abolished in 2015.
+
+References
+[1] https://stats.example.gov/lakes/veridian
+[2] https://journal.example.org/articles/veridian-levels
+[3] https://blog.example.com/veridian-jobs

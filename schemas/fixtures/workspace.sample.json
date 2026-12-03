@@ -1,0 +1,683 @@
+{
+  "app": "information-verifier",
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-03T09:30:00.000Z",
+  "threads": [
+    {
+      "id": "thread-1",
+      "title": "Lake and river claims (sample)",
+      "createdAt": "2026-12-03T09:00:00.000Z",
+      "updatedAt": "2026-12-03T09:20:00.000Z",
+      "reports": [
+        {
+          "id": "report-a",
+          "inputText": "Lake Veridian is the deepest lake in the Aldermark region, reaching 412 metres [1]. Its water level has risen by about 8 centimetres per decade since 1960 [2]. Local tourism supports roughly 30,000 jobs [3]. Many visitors consider it the most beautiful lake in the region. Fishing quotas were abolished in 2015.\n\nReferences\n[1] https://stats.example.gov/lakes/veridian\n[2] https://journal.example.org/articles/veridian-levels\n[3] https://blog.example.com/veridian-jobs",
+          "createdAt": "2026-12-03T09:00:00.000Z",
+          "mode": "citation",
+          "claims": [
+            {
+              "id": "report-a-claim-1",
+              "text": "Lake Veridian is the deepest lake in the Aldermark region, reaching 412 metres",
+              "span": {
+                "start": 0,
+                "end": 78
+              },
+              "checkable": true,
+              "topic": "earth_environment",
+              "topicOverride": null,
+              "citations": [
+                {
+                  "id": "report-a-c1",
+                  "raw": "[1]",
+                  "url": "https://stats.example.gov/lakes/veridian",
+                  "doi": null,
+                  "fetch": {
+                    "status": "ok",
+                    "httpStatus": 200,
+                    "finalUrl": "https://stats.example.gov/lakes/veridian",
+                    "detail": null
+                  },
+                  "source": {
+                    "domain": "stats.example.gov",
+                    "tier": 1,
+                    "tierStatus": "approved",
+                    "ratedBy": "sample",
+                    "category": "government statistics",
+                    "topics": [],
+                    "signals": [
+                      {
+                        "id": "domain_gov",
+                        "params": {
+                          "domain": "stats.example.gov"
+                        },
+                        "text": "Published on a government domain (stats.example.gov)."
+                      },
+                      {
+                        "id": "https",
+                        "params": {},
+                        "text": "The page is served over HTTPS."
+                      },
+                      {
+                        "id": "author_none",
+                        "params": {},
+                        "text": "No author is listed on the page."
+                      },
+                      {
+                        "id": "publisher_tier",
+                        "params": {
+                          "name": "stats.example.gov",
+                          "tier": 1,
+                          "category": "government statistics"
+                        },
+                        "text": "Publisher stats.example.gov is in tier 1 of this app’s source list (government statistics)."
+                      }
+                    ]
+                  },
+                  "passages": [
+                    {
+                      "id": "p1",
+                      "text": "Lake Veridian has a maximum depth of 412 metres, the greatest of any lake in Aldermark.",
+                      "start": 0,
+                      "origin": "page"
+                    },
+                    {
+                      "id": "p2",
+                      "text": "Surface area is 38 square kilometres.",
+                      "start": 89,
+                      "origin": "page"
+                    }
+                  ],
+                  "outcome": "supports",
+                  "quote": {
+                    "text": "maximum depth of 412 metres, the greatest of any lake in Aldermark",
+                    "passageId": "p1",
+                    "verified": true
+                  }
+                }
+              ],
+              "verdict": "supported",
+              "reasonCodes": []
+            },
+            {
+              "id": "report-a-claim-2",
+              "text": "Its water level has risen by about 8 centimetres per decade since 1960",
+              "span": {
+                "start": 84,
+                "end": 154
+              },
+              "checkable": true,
+              "topic": "earth_environment",
+              "topicOverride": "physical_sciences",
+              "citations": [
+                {
+                  "id": "report-a-c2",
+                  "raw": "[2]",
+                  "url": "https://journal.example.org/articles/veridian-levels",
+                  "doi": null,
+                  "fetch": {
+                    "status": "ok",
+                    "httpStatus": 200,
+                    "finalUrl": "https://journal.example.org/articles/veridian-levels",
+                    "detail": null
+                  },
+                  "source": {
+                    "domain": "journal.example.org",
+                    "tier": 1,
+                    "tierStatus": "approved",
+                    "ratedBy": "sample",
+                    "category": "journal publisher",
+                    "topics": [],
+                    "signals": [
+                      {
+                        "id": "doi_registered",
+                        "params": {
+                          "journal": "Journal of Example Limnology"
+                        },
+                        "text": "Has a DOI registered with Crossref; journal: Journal of Example Limnology."
+                      },
+                      {
+                        "id": "author_byline",
+                        "params": {
+                          "author": "A. Researcher"
+                        },
+                        "text": "Author listed: A. Researcher."
+                      },
+                      {
+                        "id": "publisher_tier",
+                        "params": {
+                          "name": "journal.example.org",
+                          "tier": 1,
+                          "category": "journal publisher"
+                        },
+                        "text": "Publisher journal.example.org is in tier 1 of this app’s source list (journal publisher)."
+                      }
+                    ]
+                  },
+                  "passages": [
+                    {
+                      "id": "p1",
+                      "text": "Water levels rose by about 5 cm per decade between 1960 and 1990; no significant trend was detected afterwards.",
+                      "start": 0,
+                      "origin": "page"
+                    }
+                  ],
+                  "outcome": "partially_supports",
+                  "quote": {
+                    "text": "rose by about 5 cm per decade between 1960 and 1990",
+                    "passageId": "p1",
+                    "verified": true
+                  }
+                }
+              ],
+              "verdict": "mixed",
+              "reasonCodes": []
+            },
+            {
+              "id": "report-a-claim-3",
+              "text": "Local tourism supports roughly 30,000 jobs",
+              "span": {
+                "start": 160,
+                "end": 202
+              },
+              "checkable": true,
+              "topic": "economics_business",
+              "topicOverride": null,
+              "citations": [
+                {
+                  "id": "report-a-c3",
+                  "raw": "[3]",
+                  "url": "https://blog.example.com/veridian-jobs",
+                  "doi": null,
+                  "fetch": {
+                    "status": "ok",
+                    "httpStatus": 200,
+                    "finalUrl": "https://blog.example.com/veridian-jobs",
+                    "detail": null
+                  },
+                  "source": {
+                    "domain": "blog.example.com",
+                    "tier": 4,
+                    "tierStatus": "approved",
+                    "ratedBy": "sample",
+                    "category": "personal blog",
+                    "topics": [],
+                    "signals": [
+                      {
+                        "id": "https",
+                        "params": {},
+                        "text": "The page is served over HTTPS."
+                      },
+                      {
+                        "id": "author_none",
+                        "params": {},
+                        "text": "No author is listed on the page."
+                      },
+                      {
+                        "id": "publisher_tier",
+                        "params": {
+                          "name": "blog.example.com",
+                          "tier": 4,
+                          "category": "personal blog"
+                        },
+                        "text": "Publisher blog.example.com is in tier 4 of this app’s source list (personal blog)."
+                      }
+                    ]
+                  },
+                  "passages": [
+                    {
+                      "id": "p1",
+                      "text": "I heard tourism around the lake supports roughly 30,000 jobs.",
+                      "start": 0,
+                      "origin": "page"
+                    }
+                  ],
+                  "outcome": "supports",
+                  "quote": {
+                    "text": "tourism around the lake supports roughly 30,000 jobs",
+                    "passageId": "p1",
+                    "verified": true
+                  }
+                }
+              ],
+              "verdict": "insufficient_evidence",
+              "reasonCodes": [
+                "ONLY_LOW_TIER_SOURCES"
+              ]
+            },
+            {
+              "id": "report-a-claim-4",
+              "text": "Many visitors consider it the most beautiful lake in the region",
+              "span": {
+                "start": 208,
+                "end": 271
+              },
+              "checkable": false,
+              "topic": "unclear",
+              "topicOverride": null,
+              "citations": [],
+              "verdict": "not_checkable",
+              "reasonCodes": []
+            },
+            {
+              "id": "report-a-claim-5",
+              "text": "Fishing quotas were abolished in 2015",
+              "span": {
+                "start": 273,
+                "end": 310
+              },
+              "checkable": true,
+              "topic": "unclear",
+              "topicOverride": null,
+              "citations": [],
+              "verdict": "insufficient_evidence",
+              "reasonCodes": [
+                "NO_CITATION"
+              ]
+            }
+          ],
+          "headline": {
+            "counts": {
+              "supported": 1,
+              "contradicted": 0,
+              "mixed": 1,
+              "insufficient_evidence": 2,
+              "not_checkable": 1
+            },
+            "text": "5 claims checked: 1 supported, 1 mixed, 2 insufficient evidence, 1 not checkable."
+          },
+          "meta": {
+            "schemaVersion": 1,
+            "pipelineVersion": "fixture",
+            "stubbedStages": [
+              "topic"
+            ]
+          }
+        },
+        {
+          "id": "report-b",
+          "inputText": "The Orlin River flows for 640 kilometres before reaching the sea [1]. The river's delta was fully drained in 1985 [2]. A 2019 survey found the trout population has doubled [3]. The basin receives more rain than any other in the country [4]. Annual flooding costs about 12 million in damages [5][6].\n\nReferences\n[1] https://news.example.com/orlin-river\n[2] https://archive.example.org/orlin-delta\n[3] https://old.example.org/missing-survey\n[4] https://paywalled.example.com/rainfall-report\n[5] https://stats.example.gov/floods\n[6] https://research.example.edu/flood-costs",
+          "createdAt": "2026-12-03T09:00:00.000Z",
+          "mode": "citation",
+          "claims": [
+            {
+              "id": "report-b-claim-1",
+              "text": "The Orlin River flows for 640 kilometres before reaching the sea",
+              "span": {
+                "start": 0,
+                "end": 64
+              },
+              "checkable": true,
+              "topic": "unclear",
+              "topicOverride": null,
+              "citations": [
+                {
+                  "id": "report-b-c1",
+                  "raw": "[1]",
+                  "url": "https://news.example.com/orlin-river",
+                  "doi": null,
+                  "fetch": {
+                    "status": "ok",
+                    "httpStatus": 200,
+                    "finalUrl": "https://news.example.com/orlin-river",
+                    "detail": null
+                  },
+                  "source": {
+                    "domain": "news.example.com",
+                    "tier": 2,
+                    "tierStatus": "approved",
+                    "ratedBy": "sample",
+                    "category": "news organisation",
+                    "topics": [],
+                    "signals": [
+                      {
+                        "id": "https",
+                        "params": {},
+                        "text": "The page is served over HTTPS."
+                      },
+                      {
+                        "id": "publisher_unrated",
+                        "params": {},
+                        "text": "This publisher is not in this app’s source list."
+                      }
+                    ]
+                  },
+                  "passages": [
+                    {
+                      "id": "p1",
+                      "text": "The Orlin River, 590 kilometres long, empties into the Southern Sea near Port Hale.",
+                      "start": 0,
+                      "origin": "page"
+                    }
+                  ],
+                  "outcome": "contradicts",
+                  "quote": {
+                    "text": "590 kilometres long",
+                    "passageId": "p1",
+                    "verified": true
+                  }
+                }
+              ],
+              "verdict": "contradicted",
+              "reasonCodes": []
+            },
+            {
+              "id": "report-b-claim-2",
+              "text": "The river's delta was fully drained in 1985",
+              "span": {
+                "start": 70,
+                "end": 113
+              },
+              "checkable": true,
+              "topic": "unclear",
+              "topicOverride": null,
+              "citations": [
+                {
+                  "id": "report-b-c2",
+                  "raw": "[2]",
+                  "url": "https://archive.example.org/orlin-delta",
+                  "doi": null,
+                  "fetch": {
+                    "status": "ok",
+                    "httpStatus": 200,
+                    "finalUrl": "https://archive.example.org/orlin-delta",
+                    "detail": null
+                  },
+                  "source": {
+                    "domain": "archive.example.org",
+                    "tier": "unrated",
+                    "tierStatus": "none",
+                    "ratedBy": null,
+                    "category": null,
+                    "topics": [],
+                    "signals": [
+                      {
+                        "id": "https",
+                        "params": {},
+                        "text": "The page is served over HTTPS."
+                      },
+                      {
+                        "id": "publisher_unrated",
+                        "params": {},
+                        "text": "This publisher is not in this app’s source list."
+                      }
+                    ]
+                  },
+                  "passages": [
+                    {
+                      "id": "p1",
+                      "text": "The delta hosts over 200 bird species and is a protected wetland.",
+                      "start": 0,
+                      "origin": "page"
+                    }
+                  ],
+                  "outcome": "does_not_address",
+                  "quote": null
+                }
+              ],
+              "verdict": "insufficient_evidence",
+              "reasonCodes": [
+                "SOURCE_DOES_NOT_ADDRESS"
+              ]
+            },
+            {
+              "id": "report-b-claim-3",
+              "text": "A 2019 survey found the trout population has doubled",
+              "span": {
+                "start": 119,
+                "end": 171
+              },
+              "checkable": true,
+              "topic": "unclear",
+              "topicOverride": null,
+              "citations": [
+                {
+                  "id": "report-b-c3",
+                  "raw": "[3]",
+                  "url": "https://old.example.org/missing-survey",
+                  "doi": null,
+                  "fetch": {
+                    "status": "not_found",
+                    "httpStatus": 404,
+                    "finalUrl": "https://old.example.org/missing-survey",
+                    "detail": null
+                  },
+                  "source": {
+                    "domain": "old.example.org",
+                    "tier": "unrated",
+                    "tierStatus": "none",
+                    "ratedBy": null,
+                    "category": null,
+                    "topics": [],
+                    "signals": []
+                  },
+                  "passages": [],
+                  "outcome": "citation_not_found",
+                  "quote": null
+                }
+              ],
+              "verdict": "insufficient_evidence",
+              "reasonCodes": [
+                "CITATION_NOT_FOUND"
+              ]
+            },
+            {
+              "id": "report-b-claim-4",
+              "text": "The basin receives more rain than any other in the country",
+              "span": {
+                "start": 177,
+                "end": 235
+              },
+              "checkable": true,
+              "topic": "unclear",
+              "topicOverride": null,
+              "citations": [
+                {
+                  "id": "report-b-c4",
+                  "raw": "[4]",
+                  "url": "https://paywalled.example.com/rainfall-report",
+                  "doi": null,
+                  "fetch": {
+                    "status": "paywalled",
+                    "httpStatus": 200,
+                    "finalUrl": "https://paywalled.example.com/rainfall-report",
+                    "detail": "paywall_markers"
+                  },
+                  "source": {
+                    "domain": "paywalled.example.com",
+                    "tier": "unrated",
+                    "tierStatus": "none",
+                    "ratedBy": null,
+                    "category": null,
+                    "topics": [],
+                    "signals": []
+                  },
+                  "passages": [],
+                  "outcome": "not_accessible",
+                  "quote": null
+                }
+              ],
+              "verdict": "insufficient_evidence",
+              "reasonCodes": [
+                "SOURCE_NOT_ACCESSIBLE"
+              ]
+            },
+            {
+              "id": "report-b-claim-5",
+              "text": "Annual flooding costs about 12 million in damages",
+              "span": {
+                "start": 241,
+                "end": 290
+              },
+              "checkable": true,
+              "topic": "unclear",
+              "topicOverride": null,
+              "citations": [
+                {
+                  "id": "report-b-c5",
+                  "raw": "[5]",
+                  "url": "https://stats.example.gov/floods",
+                  "doi": null,
+                  "fetch": {
+                    "status": "ok",
+                    "httpStatus": 200,
+                    "finalUrl": "https://stats.example.gov/floods",
+                    "detail": null
+                  },
+                  "source": {
+                    "domain": "stats.example.gov",
+                    "tier": 1,
+                    "tierStatus": "approved",
+                    "ratedBy": "sample",
+                    "category": "government statistics",
+                    "topics": [],
+                    "signals": [
+                      {
+                        "id": "domain_gov",
+                        "params": {
+                          "domain": "stats.example.gov"
+                        },
+                        "text": "Published on a government domain (stats.example.gov)."
+                      },
+                      {
+                        "id": "https",
+                        "params": {},
+                        "text": "The page is served over HTTPS."
+                      },
+                      {
+                        "id": "author_none",
+                        "params": {},
+                        "text": "No author is listed on the page."
+                      },
+                      {
+                        "id": "publisher_tier",
+                        "params": {
+                          "name": "stats.example.gov",
+                          "tier": 1,
+                          "category": "government statistics"
+                        },
+                        "text": "Publisher stats.example.gov is in tier 1 of this app’s source list (government statistics)."
+                      }
+                    ]
+                  },
+                  "passages": [
+                    {
+                      "id": "p1",
+                      "text": "Average annual flood damage in the Orlin basin is estimated at 12 million.",
+                      "start": 0,
+                      "origin": "page"
+                    }
+                  ],
+                  "outcome": "supports",
+                  "quote": {
+                    "text": "annual flood damage in the Orlin basin is estimated at 12 million",
+                    "passageId": "p1",
+                    "verified": true
+                  }
+                },
+                {
+                  "id": "report-b-c6",
+                  "raw": "[6]",
+                  "url": "https://research.example.edu/flood-costs",
+                  "doi": null,
+                  "fetch": {
+                    "status": "ok",
+                    "httpStatus": 200,
+                    "finalUrl": "https://research.example.edu/flood-costs",
+                    "detail": null
+                  },
+                  "source": {
+                    "domain": "research.example.edu",
+                    "tier": 1,
+                    "tierStatus": "approved",
+                    "ratedBy": "sample",
+                    "category": "university",
+                    "topics": [],
+                    "signals": [
+                      {
+                        "id": "https",
+                        "params": {},
+                        "text": "The page is served over HTTPS."
+                      },
+                      {
+                        "id": "publisher_unrated",
+                        "params": {},
+                        "text": "This publisher is not in this app’s source list."
+                      }
+                    ]
+                  },
+                  "passages": [
+                    {
+                      "id": "p1",
+                      "text": "Our revised estimate puts annual flood damage at 31 million once indirect losses are included.",
+                      "start": 0,
+                      "origin": "page"
+                    }
+                  ],
+                  "outcome": "contradicts",
+                  "quote": {
+                    "text": "annual flood damage at 31 million",
+                    "passageId": "p1",
+                    "verified": true
+                  }
+                }
+              ],
+              "verdict": "mixed",
+              "reasonCodes": []
+            }
+          ],
+          "headline": {
+            "counts": {
+              "supported": 0,
+              "contradicted": 1,
+              "mixed": 1,
+              "insufficient_evidence": 3,
+              "not_checkable": 0
+            },
+            "text": "5 claims checked: 1 contradicted, 1 mixed, 3 insufficient evidence."
+          },
+          "meta": {
+            "schemaVersion": 1,
+            "pipelineVersion": "fixture",
+            "stubbedStages": [
+              "topic"
+            ]
+          }
+        }
+      ],
+      "chat": [
+        {
+          "id": "msg-1",
+          "role": "user",
+          "content": "Which claim in the first report has the weakest evidence?",
+          "createdAt": "2026-12-03T09:10:00.000Z",
+          "refs": []
+        },
+        {
+          "id": "msg-2",
+          "role": "assistant",
+          "content": "In the stored report, claim 3 rests only on a Tier 4 source (blog.example.com), so it is rated insufficient evidence. Claim 5 has no citation at all.",
+          "createdAt": "2026-12-03T09:10:05.000Z",
+          "refs": [
+            {
+              "reportId": "report-a",
+              "claimId": "report-a-claim-3",
+              "citationId": "report-a-c3"
+            },
+            {
+              "reportId": "report-a",
+              "claimId": "report-a-claim-5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thread-2",
+      "title": "Untitled research",
+      "createdAt": "2026-12-03T09:25:00.000Z",
+      "updatedAt": "2026-12-03T09:25:00.000Z",
+      "reports": [],
+      "chat": []
+    }
+  ]
+}
