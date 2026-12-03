@@ -1,6 +1,9 @@
-Lake Veridian is the deepest lake in the Aldermark region, reaching 412 metres [1]. Its water level has risen by about 8 centimetres per decade since 1960 [2]. Local tourism supports roughly 30,000 jobs [3]. Many visitors consider it the most beautiful lake in the region. Fishing quotas were abolished in 2015.
+Lake Baikal is the deepest lake in the world [1]. A 2015 Nature review described how deep learning finds structure in large data sets using backpropagation [2]. The Transformer architecture relies entirely on attention, dispensing with recurrence and convolutions [3]. A 2021 study found that octopuses can recognise individual humans after a single meeting [4]. The Wikipedia article on this topic was published in 2010 [5]. Shipping costs fell sharply last decade [6].
 
 References
-[1] https://stats.example.gov/lakes/veridian
-[2] https://journal.example.org/articles/veridian-levels
-[3] https://blog.example.com/veridian-jobs
+[1] https://en.wikipedia.org/wiki/Lake_Baikal
+[2] LeCun, Y., Bengio, Y., Hinton, G. (2015). Deep learning. Nature. doi:10.1038/nature14539
+[3] https://arxiv.org/pdf/1706.03762
+[4] Smith, J. (2021). Octopus recognition. doi:10.9999/octopus-recognition-2021
+[5] https://en.wikipedia.org/wiki/This_page_does_not_exist_zzz
+[6] Jones, K. (2020). Container shipping trends. Journal of Maritime Economics.

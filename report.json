@@ -1,15 +1,15 @@
 ﻿{
-  "id": "report-f6074885-309c-42a3-9d53-9ee8c920edaa",
-  "inputText": "Lake Veridian is the deepest lake in the Aldermark region, reaching 412 metres [1]. Its water level has risen by about 8 centimetres per decade since 1960 [2]. Local tourism supports roughly 30,000 jobs [3]. Many visitors consider it the most beautiful lake in the region. Fishing quotas were abolished in 2015.\r\n\r\nReferences\r\n[1] https://stats.example.gov/lakes/veridian\r\n[2] https://journal.example.org/articles/veridian-levels\r\n[3] https://blog.example.com/veridian-jobs",
-  "createdAt": "2026-12-03T11:16:26.502Z",
+  "id": "report-2a4c434b-f13c-4a93-933d-75e4f7c33804",
+  "inputText": "Lake Baikal is the deepest lake in the world [1]. A 2015 Nature review described how deep learning finds structure in large data sets using backpropagation [2]. The Transformer architecture relies entirely on attention, dispensing with recurrence and convolutions [3]. A 2021 study found that octopuses can recognise individual humans after a single meeting [4]. The Wikipedia article on this topic was published in 2010 [5]. Shipping costs fell sharply last decade [6].\r\n\r\nReferences\r\n[1] https://en.wikipedia.org/wiki/Lake_Baikal\r\n[2] LeCun, Y., Bengio, Y., Hinton, G. (2015). Deep learning. Nature. doi:10.1038/nature14539\r\n[3] https://arxiv.org/pdf/1706.03762\r\n[4] Smith, J. (2021). Octopus recognition. doi:10.9999/octopus-recognition-2021\r\n[5] https://en.wikipedia.org/wiki/This_page_does_not_exist_zzz\r\n[6] Jones, K. (2020). Container shipping trends. Journal of Maritime Economics.",
+  "createdAt": "2026-12-03T11:21:22.088Z",
   "mode": "citation",
   "claims": [
     {
       "id": "claim-1",
-      "text": "Lake Veridian is the deepest lake in the Aldermark region, reaching 412 metres",
+      "text": "Lake Baikal is the deepest lake in the world",
       "span": {
         "start": 0,
-        "end": 78
+        "end": 44
       },
       "checkable": true,
       "topic": "unclear",
@@ -18,16 +18,16 @@
         {
           "id": "claim-1-c1",
           "raw": "[1]",
-          "url": "https://stats.example.gov/lakes/veridian",
+          "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
           "doi": null,
           "fetch": {
-            "status": "not_found",
-            "httpStatus": null,
-            "finalUrl": "https://stats.example.gov/lakes/veridian",
-            "detail": "dns_not_found"
+            "status": "ok",
+            "httpStatus": 200,
+            "finalUrl": "https://en.wikipedia.org/wiki/Lake_Baikal",
+            "detail": null
           },
           "source": {
-            "domain": "stats.example.gov",
+            "domain": "en.wikipedia.org",
             "tier": "unrated",
             "tierStatus": "none",
             "ratedBy": null,
@@ -35,22 +35,1289 @@
             "topics": [],
             "signals": []
           },
-          "passages": [],
-          "outcome": "citation_not_found",
+          "passages": [
+            {
+              "id": "p1",
+              "text": "Lake Baikal\n\nĐĐ·ĐµÑ€Đ¾ Đ‘Đ°Đ¹ĐºĐ°Đ» (Russian)\n\nĐ‘Đ°Đ¹Đ³Đ°Đ» Đ´Đ°Đ»Đ°Đ¹ (Buryat)\n\nSatellite photo of Baikal, 2001\n\nMap credit\n\nLake Baikal\n\nLocation within Republic of Buryatia",
+              "start": 0,
+              "origin": "page"
+            },
+            {
+              "id": "p2",
+              "text": "Map credit\n\nLake Baikal\n\nLocation within Irkutsk Oblast\n\nMap credit\n\nLake Baikal\n\nLocation within Russia\n\nLocation\n\nSiberia, Russia",
+              "start": 156,
+              "origin": "page"
+            },
+            {
+              "id": "p3",
+              "text": "Coordinates\n\n53Â°30â€²N 108Â°0â€²E / 53.500Â°N 108.000Â°E\n\nLake type\n\nAncient lake, continental rift lake\n\nPrimary inflows\n\nSelenga, Barguzin, Upper Angara",
+              "start": 289,
+              "origin": "page"
+            },
+            {
+              "id": "p4",
+              "text": "Primary outflows\n\nAngara\n\nCatchment area\n\n560,000 km2 (216,000 sq mi)\n\nBasin countries\n\nRussia\n\nMax. length\n\n636 km (395 mi)",
+              "start": 438,
+              "origin": "page"
+            },
+            {
+              "id": "p5",
+              "text": "Max. width\n\n79 km (49 mi)\n\nSurface area\n\n31,722 km2 (12,248 sq mi)[1]\n\nAverage depth\n\n744.4 m (2,442 ft)[1]\n\nMax. depth\n\n1,642 m (5,387 ft)[1]",
+              "start": 564,
+              "origin": "page"
+            },
+            {
+              "id": "p6",
+              "text": "Water volume\n\n23,610 km3 (5,660 cu mi)[1]\n\nResidence time\n\n330 years[2]\n\nShore length1\n\n2,100 km (1,300 mi)\n\nSurface elevation",
+              "start": 708,
+              "origin": "page"
+            },
+            {
+              "id": "p7",
+              "text": "455.5 m (1,494 ft)\n\nFrozen\n\nJanuaryâ€“May\n\nIslands\n\n27 (Olkhon Island)\n\nSettlements\n\nSeverobaykalsk, Slyudyanka, Baykalsk, Ust-Barguzin, Listvyanka",
+              "start": 836,
+              "origin": "page"
+            },
+            {
+              "id": "p8",
+              "text": "UNESCO World Heritage Site\n\nCriteria\n\nNatural: vii, viii, ix, x\n\nReference\n\n754\n\nInscription\n\n1996 (20th Session)\n\nArea\n\n8,800,000 ha (22,000,000 acres)",
+              "start": 983,
+              "origin": "page"
+            },
+            {
+              "id": "p9",
+              "text": "1 Shore length is not a well-defined measure.\n\nLake Baikal[a] is a rift lake and the deepest lake in the world.[5] It is situated in southern Siberia, Russia, between the federal subjects of Irkutsk Oblast to the northwest and the Republic of Buryatia to the southeast.",
+              "start": 1137,
+              "origin": "page"
+            },
+            {
+              "id": "p10",
+              "text": "At 31,722 km2 (12,248 sq mi)â€”slightly larger than Belgiumâ€”Lake Baikal is the world's seventh-largest lake by surface area,[6] as well as the second-largest lake in Eurasia after the Caspian Sea. However, because it is also the deepest lake,[7] with a maximum depth of 1,642 metres (5,387 feet),[1] Lake Baikal is the world's largest freshwater lake by volume, containing 23,615.39 km3 (5,670 cu mi) of water[1] or 22â€“23% of the world's fresh surface water,[8][9] more than all of the North American Great Lakes combined.[10] It is also the world's oldest lake[11] at 25â€“30 million years,[12][13] and among the clearest.[14] It is estimated that the lake contains around 19% of the unfrozen fresh water on the planet.[15]",
+              "start": 1408,
+              "origin": "page"
+            },
+            {
+              "id": "p11",
+              "text": "Lake Baikal is home to thousands of species of plants and animals, many of them endemic to the region. It is also home to Buryat tribes, who raise goats, camels, cattle, sheep, and horses,[16] on the eastern side of the lake within Buryatia,[17] where the mean temperature varies from a winter minimum of âˆ’19 Â°C (âˆ’2 Â°F) to a summer maximum of 14 Â°C (57 Â°F).[18] The region to the east of Lake Baikal is referred to as Transbaikalia or as the Transbaikal,[19] and the loosely defined region around the lake itself is sometimes known as Baikalia. UNESCO declared Baikal a World Heritage Site in 1996.[20]",
+              "start": 2130,
+              "origin": "page"
+            },
+            {
+              "id": "p12",
+              "text": "Geography and hydrography\n\n[edit]\n\nThe Yenisey basin, which includes Lake Baikal\n\nLake Baikal is in a rift valley, created by the Baikal Rift Zone, where the Earth's crust is slowly pulling apart.[6] At 636 km (395 mi) long and 79 km (49 mi) wide, Lake Baikal has the largest surface area of any freshwater lake in Asia, at 31,722 km2 (12,248 sq mi), and is the deepest lake in the world at 1,642 metres (5,387 feet; 898 fathoms). The surface of the lake is 455.5 m (1,494 ft) above sea level, while the bottom of the lake is 1,186.5 m (3,893 ft; 648.8 fathoms) below sea level, and below this lies some 7 km (4.3 mi) of sediment, placing the rift floor some 8â€“11 km (5.0â€“6.8 mi) below the surface, the deepest continental rift on Earth.[6]",
+              "start": 2734,
+              "origin": "page"
+            },
+            {
+              "id": "p13",
+              "text": "In geological terms, the rift is young and activeâ€”it widens about 4 mm (0.16 in) per year.[21] The fault zone is also seismically active; hot springs occur in the area and notable earthquakes happen every few years. The lake is divided into three basins: North, Central, and South, with depths about 900 m (3,000 ft), 1,600 m (5,200 ft), and 1,400 m (4,600 ft), respectively. Fault-controlled accommodation zones rising to depths of 300 m (980 ft) separate the basins. The North and Central basins are separated by Academician Ridge, while the area around the Selenga Delta and the Buguldeika Saddle separates the Central and South basins. The lake drains into the Angara, a tributary of the Yenisey. Landforms include Cape Ryty on Baikal's northwest coast.",
+              "start": 3476,
+              "origin": "page"
+            },
+            {
+              "id": "p14",
+              "text": "Baikal's age is estimated at 25â€“30 million years, making it the most ancient lake in geological history.[12][13] It is unique among large, high-latitude lakes, as its sediments have not been scoured by overriding continental ice sheets. Russian, U.S., and Japanese cooperative studies of deep-drilling core sediments in the 1990s provide a detailed record of climatic variation over the past 6.7 million years.[22][23]",
+              "start": 4235,
+              "origin": "page"
+            },
+            {
+              "id": "p15",
+              "text": "Longer and deeper sediment cores are expected in the near future.[needs update] Lake Baikal is the only confined freshwater lake in which direct and indirect evidence of gas hydrates exists.[24][25][26]",
+              "start": 4655,
+              "origin": "page"
+            },
+            {
+              "id": "p16",
+              "text": "The lake is surrounded by mountains; the Baikal Mountains on the north shore, the Barguzin Range on the northeastern shore and the Primorsky Range stretching along the western shore. The mountains and the taiga are protected as a national park. It contains 27 islands; the largest, Olkhon, is 72 km (45 mi) long and is the third-largest lake-bound island in the world. The lake is fed by as many as 330 inflowing rivers.[27] The main rivers draining directly into Baikal are the Selenga, the Barguzin, the Upper Angara, the Turka, the Sarma, and the Snezhnaya. It is drained through a single outlet, the Angara.",
+              "start": 4859,
+              "origin": "page"
+            },
+            {
+              "id": "p17",
+              "text": "Regular winds exist in Baikal's rift valley.[28]\n\nWater characteristics\n\n[edit]\n\nLake Baikal's water is especially clear",
+              "start": 5472,
+              "origin": "page"
+            },
+            {
+              "id": "p18",
+              "text": "Baikal is one of the clearest lakes in the world.[14] During the winter, the water transparency in open sections can be as much as 30â€“40 m (100â€“130 ft), but during the summer it is typically 5â€“8 m (15â€“25 ft).[29] Baikal is rich in oxygen, even in deep sections,[29] which separates it from distinctly stratified bodies of water such as Lake Tanganyika and the Black Sea.[30][31]",
+              "start": 5594,
+              "origin": "page"
+            },
+            {
+              "id": "p19",
+              "text": "In Lake Baikal, the water temperature varies significantly depending on location, depth, and time of the year. During the winter and spring, the surface freezes for about 4â€“5 months; from early January to early Mayâ€“June (latest in the north), the lake surface is covered in ice.[32] On average, the ice reaches a thickness of 0.5 to 1.4 m (1.6â€“4.6 ft),[33] but in some places with hummocks, it can be more than 2 m (6.6 ft).[32] During this period, the temperature slowly increases with depth in the lake, being coldest near the ice-covered surface at around freezing, and reaching about 3.5â€“3.8 Â°C (38.3â€“38.8 Â°F) at a depth of 200â€“250 m (660â€“820 ft).[34]",
+              "start": 5974,
+              "origin": "page"
+            },
+            {
+              "id": "p20",
+              "text": "After the surface ice breaks up, the surface water is slowly warmed by the sun, and in Mayâ€“June, the upper 300 m (980 ft) becomes homothermic (same temperature throughout) at around 4 Â°C (39 Â°F) because of water mixing.[29][34] The sun continues to heat up the surface layer, and at the peak in August can reach up to about 16 Â°C (61 Â°F) in the main sections[34] and 20â€“24 Â°C (68â€“75 Â°F) in shallow bays in the southern half of the lake.[29][35]",
+              "start": 6631,
+              "origin": "page"
+            },
+            {
+              "id": "p21",
+              "text": "During this time, the pattern is inverted compared to the winter and spring, as the water temperature falls with increasing depth. As the autumn begins, the surface temperature falls again and a second homothermic period at around 4 Â°C (39 Â°F) of the upper circa 300 m (980 ft) occurs in Octoberâ€“November.[29][34] In the deepest parts of the lake, from about 300 m (980 ft), the temperature is stable at 3.1â€“3.4 Â°C (37.6â€“38.1 Â°F) with only minor annual variations.[34]",
+              "start": 7077,
+              "origin": "page"
+            },
+            {
+              "id": "p22",
+              "text": "The average surface temperature has risen by almost 1.5 Â°C (2.7 Â°F) in the last 50 years, resulting in a shorter period when the lake is covered by ice.[13] At some locations, hydrothermal vents with water that is about 50 Â°C (122 Â°F) have been found. These are mostly in deep water but locally have also been found in relatively shallow water. They have little effect on the lake's temperature because of its huge volume.[34]",
+              "start": 7547,
+              "origin": "page"
+            },
+            {
+              "id": "p23",
+              "text": "Stormy weather on the lake is common, especially during the summer and autumn, and can result in waves as high as 4.5 m (15 ft).[29]",
+              "start": 7975,
+              "origin": "page"
+            },
+            {
+              "id": "p24",
+              "text": "Lake Baikal as seen from the OrbView-2 satellite\n\nSpring ice melt underway on Lake Baikal, on 4 May, 2012[b]\n\nIce cover survey on the lake",
+              "start": 8109,
+              "origin": "page"
+            },
+            {
+              "id": "p25",
+              "text": "Circle of thin ice, diameter of 4.4 km (2.7 mi) at the lake's southern tip, probably caused by convection\n\nDelta of the Selenga River, Baikal's main tributary",
+              "start": 8249,
+              "origin": "page"
+            },
+            {
+              "id": "p26",
+              "text": "The Baikal seal is endemic to Lake Baikal.\n\nLake Baikal is rich in biodiversity. It hosts more than 1,000 species of plants and 2,500 species of animals based on current knowledge, but the actual figures for both groups are believed to be significantly higher.[29]",
+              "start": 8409,
+              "origin": "page"
+            },
+            {
+              "id": "p27",
+              "text": "The watershed of Lake Baikal has numerous floral species represented. The marsh thistle (Cirsium palustre) is found here at the eastern limit of its geographic range.[36]",
+              "start": 8675,
+              "origin": "page"
+            },
+            {
+              "id": "p28",
+              "text": "Submerged macrophytic vascular plants are mostly absent, except in some shallow bays along the shores of Lake Baikal.[37] More than 85 species of submerged macrophytes have been recorded, including genera such as Ceratophyllum, Myriophyllum, Potamogeton, and Sparganium.[35] The invasive species Elodea canadensis was introduced to the lake in the 1950s.[37] Instead of vascular plants, aquatic flora is often dominated by several green algae species, notably Draparnaldioides, Tetraspora, and Ulothrix in water shallower than 20 m (65 ft); although Aegagrophila, Cladophora, and Draparnaldioides may occur deeper than 30 m (100 ft).[37] Except for Ulothrix, these green algae genera contain species endemic to Baikal.[37] More than 400 diatom species, both benthic and planktonic, are found in the lake, and about half of these are endemic to Baikal; however, significant taxonomic uncertainties rem",
+              "start": 8847,
+              "origin": "page"
+            },
+            {
+              "id": "p29",
+              "text": "ain for this group.[37]",
+              "start": 9747,
+              "origin": "page"
+            },
+            {
+              "id": "p30",
+              "text": "Baikal seal\n\nThe Baikal seal or nerpa (Pusa sibirica) is endemic to Lake Baikal.[38]",
+              "start": 9772,
+              "origin": "page"
+            },
+            {
+              "id": "p31",
+              "text": "A wide range of land mammals can be found in the habitats around the lake, such as the brown bear (Ursus arctos), Eurasian wolf (Canis lupus lupus), red fox (Vulpes vulpes), sable (Martes zibellina), stoat (Mustela erminea), least weasel (Mustela nivalis), Eurasian otter (Lutra lutra), snow leopard (Panthera uncia), Siberian tiger (Panthera tigris tigris), Amur leopard (Panthera pardus orientalis), moose (Alces alces), elk (Cervus canadensis), reindeer (Rangifer tarandus), Siberian roe deer (Capreolus pygargus), Siberian musk deer (Moschus moschiferus), wild boar (Sus scrofa), red squirrel (Sciurus vulgaris), Siberian chipmunk (Eutamias sibiricus), marmots (Marmota sp.), lemmings (Lemmus sp.), and mountain hare (Lepus timidus).[39] Until the Early Middle Ages, populations of the European bison (Bison bonasus) were found near the lake; this represented the easternmost range of the species",
+              "start": 9858,
+              "origin": "page"
+            },
+            {
+              "id": "p32",
+              "text": ".[40]",
+              "start": 10758,
+              "origin": "page"
+            },
+            {
+              "id": "p33",
+              "text": "Mongolian gulls on Baikal\n\nThere are 236 species of birds that inhabit Lake Baikal, 29 of which are waterfowl.[41] Although named after the lake, both the Baikal teal and Baikal bush warbler are widespread in eastern Asia.[42][43]",
+              "start": 10765,
+              "origin": "page"
+            },
+            {
+              "id": "p34",
+              "text": "Two species of grayling (Thymallus baikalensis and T. brevipinnis) are found only in Baikal and rivers that drain into the lake.[44][45]",
+              "start": 10997,
+              "origin": "page"
+            },
+            {
+              "id": "p35",
+              "text": "Fewer than 65 native fish species occur in the lake basin, but more than half of these are endemic.[29][46] The families Abyssocottidae (deep-water sculpins), Comephoridae (golomyankas or Baikal oilfish), and Cottocomephoridae (Baikal sculpins) are entirely restricted to the lake basin.[29][47] All these are part of the Cottoidea and are typically less than 20 cm (8 in) long.[37] Of particular note are the two species of golomyanka (Comephorus baicalensis and C. dybowskii). These long-finned, translucent fish typically live in open water at depths of 100â€“500 m (330â€“1,640 ft), but occur both shallower and much deeper.",
+              "start": 11135,
+              "origin": "page"
+            },
+            {
+              "id": "p36",
+              "text": "Together with certain abyssocottid sculpins, they are the deepest living freshwater fish in the world, occurring near the bottom of Lake Baikal.[48] The golomyankas are the primary prey of the Baikal seal and represent the largest fish biomass in the lake.[49] Beyond members of Cottoidea, there are few endemic fish species in the lake basin.[29][46]",
+              "start": 11760,
+              "origin": "page"
+            },
+            {
+              "id": "p37",
+              "text": "The omul (Coregonus migratorius) is endemic to Lake Baikal, and is a source of income to locals.\n\nThe most important local species for fisheries is the omul (Coregonus migratorius), an endemic whitefish.[29] It is caught, smoked, and then sold widely in markets around the lake. Also, a second endemic whitefish inhabits the lake, C. baicalensis.[50] The Baikal black grayling (Thymallus baicalensis), Baikal white grayling (T. brevipinnis), and Baikal sturgeon (Acipenser baerii baicalensis) are other important species with commercial value. They are also endemic to the Lake Baikal basin.[44][45][51][52]",
+              "start": 12113,
+              "origin": "page"
+            },
+            {
+              "id": "p38",
+              "text": "The lake hosts a rich endemic fauna of invertebrates. Among the most diverse invertebrate groups are the amphipod and ostracod crustaceans, freshwater snails, annelid worms and turbellarian worms.",
+              "start": 12722,
+              "origin": "page"
+            },
+            {
+              "id": "p39",
+              "text": "Brachyuropus reicherti (Acanthogammaridae), \"giant\" amphipod caught during ice fishing in the lake. This species is naturally red-orange in color",
+              "start": 12920,
+              "origin": "page"
+            },
+            {
+              "id": "p40",
+              "text": "More than 350 species and subspecies of amphipods are endemic to the lake.[53] They are exceptionally diverse in ecology and appearance, ranging from the pelagic Macrohectopus to the relatively large deep-water Abyssogammarus and Garjajewia, the tiny herbivorous Micruropus, and the parasitic Pachyschesis (parasitizing other amphipods).[54] The \"gigantism\" of some Baikal amphipods, which has been compared to that seen in Antarctic amphipods, has been linked to the high level of dissolved oxygen in the lake.[55] Among the \"giants\" are several species of spiny Acanthogammarus and Brachyuropus (Acanthogammaridae) found at both shallow and deep depths.[56] These conspicuous and common amphipods are essentially carnivores (will also take detritus), and can reach a body length up to 7 cm (2.8 in).[54][56] Another common species is another unique inhabitant of the lake: the pelagic amphipod Macr",
+              "start": 13067,
+              "origin": "page"
+            },
+            {
+              "id": "p41",
+              "text": "ohectopus branickii lives its entire life in the water column, which is unique among freshwater amphipods and has been compared to krill.[57] Statistical analysis of literature data reveals a moderate positive correlation between amphipod body length and habitat depth.[58]",
+              "start": 13967,
+              "origin": "page"
+            },
+            {
+              "id": "p42",
+              "text": "The number of isopods is low; all belonging to the family Asellidae. There are four species of the genus Baicalasellus, and the two species Mesoasellus dybowskii and Limnoasellus poberezhnii.[59][60] These six endemic species are found on rocky substrata in depths varying from 3â€“10 meters (Baicalasellus angarensis) to more than hundred meters (Mesoasellus dybowskii).[61]",
+              "start": 14242,
+              "origin": "page"
+            },
+            {
+              "id": "p43",
+              "text": "Epischurella baikalensis\n\nEpischurella baikalensis is a copepod endemic to the lake, being a very abundant species there; it was estimated that they make up 80 to 90% of the total biomass.[62][63] It is estimated that as a species, they filter as much as a thousand cubic kilometers of water a year, or the lake's entire volume every twenty-three years.[64]",
+              "start": 14617,
+              "origin": "page"
+            },
+            {
+              "id": "p44",
+              "text": "There are about 60 known species of native cladocerans (water fleas), several of them endemic.[65]\n\nSimilar to another ancient lake, Tanganyika, Baikal is a center for ostracod diversity. About 90% of the Lake Baikal ostracods are endemic,[66] meaning that there are around 200 endemic species.[67] This makes it the second-most diverse group of crustacean in the lake, after the amphipods.[66] The vast majority of the Baikal ostracods belong to the families Candonidae (more than 100 described species) and Cytherideidae (about 50 described species),[66][68] but genetic studies indicate that the true diversity in at least the latter family has been heavily underestimated.[69] The morphology of the Baikal ostracods is highly diverse.[66]",
+              "start": 14976,
+              "origin": "page"
+            },
+            {
+              "id": "p45",
+              "text": "Snails and bivalves\n\n[edit]",
+              "start": 15720,
+              "origin": "page"
+            },
+            {
+              "id": "p46",
+              "text": "As of 2006, almost 150 freshwater snails are known from Lake Baikal, including 117 endemic species from the subfamilies Baicaliinae (part of the Amnicolidae) and Benedictiinae (part of the Lithoglyphidae), and the families Planorbidae and Valvatidae.[70] All endemics have been recorded between 20 and 30 metres (66 and 98 ft), but the majority mainly live at shallower depths.[70] About 30 freshwater snail species can be seen deeper than 100 m (330 ft), which represents the approximate limit of the sunlight zone, but only ten are truly deepwater species.[70] In general, Baikal snails are thin-shelled and small.",
+              "start": 15749,
+              "origin": "page"
+            },
+            {
+              "id": "p47",
+              "text": "Two of the most common species are Benedictia baicalensis and Megalovalvata baicalensis.[71] Bivalve diversity is lower with more than 30 species; about half of these, all in the families Euglesidae, Pisidiidae, and Sphaeriidae, are endemic (the only other family in the lake is the Unionidae with a single nonendemic species).[71][72] The endemic bivalves are mainly found in shallows, with few species from deep water.[73]",
+              "start": 16366,
+              "origin": "page"
+            },
+            {
+              "id": "p48",
+              "text": "With almost 200 described species, including more than 160 endemics, the center of diversity for aquatic freshwater oligochaetes is Lake Baikal.[74] A smaller number of other freshwater annelids is known: 30 species of leeches (Hirudinea),[75] and 4 polychaetes.[74] Several hundred species of nematodes are known from the lake, but a large percentage of these are undescribed.[74]",
+              "start": 16792,
+              "origin": "page"
+            },
+            {
+              "id": "p49",
+              "text": "Museum specimen of the branching sponge Lubomirskia baicalensis (living are brighter green)\n\nMore than 140 endemic flatworm (Plathelminthes) species are in Lake Baikal, where they occur on a wide range of bottom types.[76] Most of the flatworms are predatory, and some are relatively brightly marked. They are often abundant in shallow waters, where they are typically less than 2 cm (1 in) long, but in deeper parts of the lake, the largest, Baikaloplana valida, can reach up to 30 cm (1 ft) when outstretched.[37][76]",
+              "start": 17175,
+              "origin": "page"
+            },
+            {
+              "id": "p50",
+              "text": "At least 18 species of sponges occur in the lake,[77] including about 15 species from the endemic family Lubomirskiidae (the remaining are from the nonendemic family Spongillidae),[78][79] which colonized the lake about 3.4 million years ago. The lake's sponges makes up around 44% of the benthic animal biomass.[80] Lubomirskia baicalensis, Baikalospongia bacillifera, and B. intermedia are unusually large for freshwater sponges and can reach 1 m (3.3 ft) or more.[77][81] These three are also the most common sponges in the lake.[77] While the Baikalospongia species typically have encrusting or carpet-like structures, L. baikalensis often has branching structures and in areas where common may form underwater \"forests\".[82] Most sponges in the lake are typically green when alive because of symbiotic chlorophytes (zoochlorella), but can also be brownish or yellowish.[83]",
+              "start": 17696,
+              "origin": "page"
+            },
+            {
+              "id": "p51",
+              "text": "The Baikal area, sometimes known as Baikalia, has a long history of human habitation. Near the village of Mal'ta, some 160 km northwest of the lake, remains of a young human male known as \"MA-1\" or \"Mal'ta Boy\" are indications of local habitation by the Mal'taâ€“Buret' culture ca. 24,000 BP. An early known tribe in the area was the Kurykans.[84]",
+              "start": 18576,
+              "origin": "page"
+            },
+            {
+              "id": "p52",
+              "text": "Located in the former northern territory of the Xiongnu confederation, Lake Baikal is one site of the Hanâ€“Xiongnu War, where the armies of the Han dynasty pursued and defeated the Xiongnu forces from the second century BC to the first century AD. They recorded that the lake was a \"huge sea\" (hanhai) and designated it the North Sea (BÄ›ihÇi) of the semimythical Four Seas.[85] The Kurykans, a Siberian tribe who inhabited the area in the sixth century, gave it a name that translates to \"much water\". Later on, it was called \"natural lake\" (Baygal nuur) by the Buryats and \"rich lake\" (Bay gĂ¶l) by the Yakuts.[86] Lake Baikal was under the Anbei Protectorate of the Tang dynasty from 647 CE to 682 CE.",
+              "start": 18923,
+              "origin": "page"
+            },
+            {
+              "id": "p53",
+              "text": "Little was known to Europeans about the lake until Russia expanded into the area in the 1600s.\n\nAn 1883 British map using the More Baikal (Baikal Sea) designation, rather than the conventional Ozero Baikal (Lake Baikal).",
+              "start": 19626,
+              "origin": "page"
+            },
+            {
+              "id": "p54",
+              "text": "Russian expansion into the Buryat area around Lake Baikal in 1628â€“1658 was part of the Russian conquest of Siberia.[87] It was done first by following the Angara River upstream from Yeniseysk (founded 1619) and later by moving south from the Lena River. Russians first heard of the Buryats in 1609 at Tomsk. According to folktales related a century after the fact, in 1623, Demid Pyanda, who may have been the first Russian to reach the Lena, crossed from the upper Lena to the Angara and arrived at Yeniseysk.[88]",
+              "start": 19848,
+              "origin": "page"
+            },
+            {
+              "id": "p55",
+              "text": "The Russian explorers Vikhor Savin (1624) and Maksim Perfilyev (1626 and 1627â€“28) explored Tungus country on the lower Angara. To the west, Krasnoyarsk on the upper Yenisei was founded in 1627. A number of ill-documented (poorly recorded) expeditions explored eastward from Krasnoyarsk. In 1628, Pyotr Beketov first encountered a group of Buryats and collected yasak (tribute) from them at the future site of Bratsk. In 1629, Yakov Khripunov set off from Tomsk to find a rumored silver mine. His men soon began plundering both Russians and natives. They were joined by another band of rioters from Krasnoyarsk, but left the Buryat country when they ran short of food. This made it difficult for other Russians to enter the area. In 1631, Maksim Perfilyev built an ostrog at Bratsk. The pacification was moderately successful, but in 1634, Bratsk was destroyed and its garrison killed.",
+              "start": 20364,
+              "origin": "page"
+            },
+            {
+              "id": "p56",
+              "text": "In 1635, Bratsk was restored by a punitive expedition under Radukovskii. In 1638, it was besieged unsuccessfully. In 1638, Perfilyev crossed from the Angara over the Ilim portage to the Lena River and went downstream as far as Olyokminsk. Returning, he sailed up the Vitim River into the area east of Lake Baikal (1640) where he heard reports of the Amur country. In 1641, Verkholensk was founded on the upper Lena.[citation needed ]",
+              "start": 21249,
+              "origin": "page"
+            },
+            {
+              "id": "p57",
+              "text": "In 1643, Kurbat Ivanov went further up the Lena and became the first European to see Lake Baikal and Olkhon Island.[89][90] Half his party under Skorokhodov remained on the lake, reached the Upper Angara at its northern tip, and wintered on the Barguzin River on the northeast side.[citation needed ]",
+              "start": 21684,
+              "origin": "page"
+            },
+            {
+              "id": "p58",
+              "text": "In 1644, Ivan Pokhabov went up the Angara to Baikal, becoming perhaps the first Russian to use this route, which is difficult because of the rapids. He crossed the lake and explored the lower Selenge River. About 1647, he repeated the trip, obtained guides, and visited a 'Tsetsen Khan' near Ulaanbaatar. In 1648, Ivan Galkin built an ostrog on the Barguzin River which became a center for eastward expansion. In 1652, Vasily Kolesnikov reported from Barguzin that one could reach the Amur country by following the Selenga, Uda, and Khilok Rivers to the future sites of Chita and Nerchinsk.[citation needed ]",
+              "start": 21986,
+              "origin": "page"
+            },
+            {
+              "id": "p59",
+              "text": "In the past, the Baikal was referred to by many Russians as the \"Baikal Sea\" (Đ¼Đ¾Ñ€Đµ Đ‘Đ°Đ¹ĐºĐ°Đ», More Baikal), rather than merely \"Lake Baikal\" (Đ¾Đ·ĐµÑ€Đ¾ Đ‘Đ°Đ¹ĐºĐ°Đ», Ozero Baikal).[91] This usage is attested already in the Life of Protopope Avvakum (1621â€“1682),[92] and on the late-17th-century maps by Semyon Remezov.[93] It is also attested in the famous song, now passed into the tradition, that opens with the words Đ¡Đ»Đ°Đ²Đ½Đ¾Đµ Đ¼Đ¾Ñ€Đµ, ÑĐ²ÑÑ‰ĐµĐ½Đ½Ñ‹Đ¹ Đ‘Đ°Đ¹ĐºĐ°Đ» (Glorious sea, [the] sacred Bajkal). To this day, the strait between the western shore of the Lake and the Olkhon Island is called \"Maloye More\" (ĐœĐ°Đ»Đ¾Đµ Đ¼Đ¾Ñ€Đµ), i.e. \"the Little Sea\". Lake Baikal is nicknamed \"Older sister of Sister Lakes (its sister being Lake KhĂ¶vsgĂ¶l)\".[94]",
+              "start": 22596,
+              "origin": "page"
+            },
+            {
+              "id": "p60",
+              "text": "The Trans-Siberian Railway was built between 1896 and 1902. Construction of the scenic railway around the southwestern end of Lake Baikal required 200 bridges and 33 tunnels. Until its completion, a train ferry, the SS Baikal, transported railcars across the lake from Port Baikal to Mysovaya for a number of years. As the railway was built, a large hydrogeographical expedition headed by F.K. Drizhenko produced the first detailed contour map of the lake bed.[11]",
+              "start": 23311,
+              "origin": "page"
+            },
+            {
+              "id": "p61",
+              "text": "The lake became the site of the minor military engagement between the Czechoslovak legion and the Red Army in 1918. At times during winter freezes, the lake could be crossed on foot, though at risk of frostbite and deadly hypothermia from the cold wind moving unobstructed across flat expanses of ice. In the winter of 1920, the Great Siberian Ice March occurred, when the retreating White Russian Army crossed frozen Lake Baikal. The wind on the exposed lake was so cold, many people died, freezing in place until spring thaw. Beginning in 1956, the impounding of the Irkutsk Dam on the Angara River raised the level of the lake by 1.4 m (4.6 ft).[95]",
+              "start": 23777,
+              "origin": "page"
+            },
+            {
+              "id": "p62",
+              "text": "Russian map c. 1700, Baikal (not to scale) is at top.\n\nSteam locomotive on the Circum-Baikal Railroad\n\nAngara was launched in 1900 and is one of the oldest surviving icebreakers.",
+              "start": 24431,
+              "origin": "page"
+            },
+            {
+              "id": "p63",
+              "text": "A digital elevation model of the Lake Baikal region, NOAA 2006\n\nVladimir Putin giving an interview after completion of the dive aboard Mir-1",
+              "start": 24611,
+              "origin": "page"
+            },
+            {
+              "id": "p64",
+              "text": "Several organizations are carrying out natural research projects on Lake Baikal. Most of them are governmental or associated with governmental organizations. The Baikalian Research Centre is an independent research organization carrying out environmental, educational and research projects at Lake Baikal.[96]",
+              "start": 24753,
+              "origin": "page"
+            },
+            {
+              "id": "p65",
+              "text": "In July 2008, Russia sent two small submersibles, Mir-1 and Mir-2, to descend 1,592 m (5,223 ft) to the bottom of Lake Baikal to conduct geological and biological tests on its unique ecosystem. Although originally reported as being successful, they did not set a world record for the deepest freshwater dive, reaching a depth of only 1,580 m (5,180 ft).[97] That record is currently held by Anatoly Sagalevich, at 1,637 m (5,371 ft) (also in Lake Baikal aboard a Pisces submersible in 1990).[97][98] Russian scientist and federal politician Artur Chilingarov, the leader of the mission, took part in the Mir dives alongside Russian president Vladimir Putin.[99][100]",
+              "start": 25064,
+              "origin": "page"
+            },
+            {
+              "id": "p66",
+              "text": "Since 1993, neutrino research has been conducted at the Baikal Deep Underwater Neutrino Telescope (BDUNT). The Baikal Neutrino Telescope NT-200 is being deployed in Lake Baikal, 3.6 km (2.2 mi) from shore at a depth of 1.1 km (0.68 mi). It consists of 192 optical modules.[101]",
+              "start": 25732,
+              "origin": "page"
+            },
+            {
+              "id": "p67",
+              "text": "Baikal fishermen fish for 15 commercially used species. The omul, found only in Baikal, accounts for most of the catch.[102]",
+              "start": 26011,
+              "origin": "page"
+            },
+            {
+              "id": "p68",
+              "text": "The lake, nicknamed \"the Pearl of Siberia\", drew investors from the tourist industry as energy revenues sparked an economic boom.[103] Viktor Grigorov's Grand Baikal in Irkutsk is one of the investors, who planned to build three hotels, creating 570 jobs. In 2007, the Russian government declared the Baikal region a special economic zone. A popular resort in Listvyanka is home to the seven-story Hotel Mayak. At the northern part of the lake, Baikalplan (a German NGO) built together with Russians in 2009 the Frolikha Adventure Coastline Track, a 100-kilometre-long (62 mi) long-distance trail as an example for sustainable development of the region.",
+              "start": 26137,
+              "origin": "page"
+            },
+            {
+              "id": "p69",
+              "text": "Baikal was also declared a UNESCO World Heritage site in 1996.[104] Rosatom plans to build a laboratory near Baikal, in conjunction with an international uranium plant and to invest $2.5 billion in the region and create 2,000 jobs in the city of Angarsk.[103]",
+              "start": 26791,
+              "origin": "page"
+            },
+            {
+              "id": "p70",
+              "text": "Lake Baikal is a popular destination among tourists from all over the world. According to the Russian Federal State Statistics Service, in 2013, 79,179 foreign tourists visited Irkutsk and Lake Baikal; in 2014, 146,937 visitors. The most popular places to stay by the lake are Listvyanka village, Olkhon Island, Kotelnikovsky cape, Baykalskiy Priboi, resort Khakusy and Turka village. The popularity of Lake Baikal is growing from year to year, but there is no developed infrastructure in the area.",
+              "start": 27052,
+              "origin": "page"
+            },
+            {
+              "id": "p71",
+              "text": "The ice road to Olkhon Island is the only legal ice road on Lake Baikal. The route is prepared by specialists every year and it opens when the ice conditions allow it. In 2015, the ice road to Olkhon was open from 17 February to 23 March. The thickness of the ice on the road is about 60 cm (24 in), maximum capacity allowedâ€”10 t (9.8 long tons; 11 short tons); it is open to the public from 9 a.m. to 6 p.m. The road through the lake is 12 km (7.5 mi) long and it goes from the village Kurkut on the mainland to Irkutskaya Guba on Olkhon Island.[105]",
+              "start": 27552,
+              "origin": "page"
+            },
+            {
+              "id": "p72",
+              "text": "Cracks in Baikal ice\n\nBaikal has a number of different tourist activities, depending on the season. Generally, Baikal has two top tourist seasons. The first season is ice season, which starts usually in mid-January and lasts till mid-April.[106] During this season ice depth increases up to 140 centimeters, that allows safe vehicle driving on the ice cover (except heavy vehicles, such as tourist buses, that do not take this risk). This allows access to the figures of ice that are formed at rocky banks of Olkhon Island, including Cape Hoboy, the Three Brothers rock, and caves to the north of Khuzhir. It also provides access to small islands like Ogoy Island and Zamogoy.",
+              "start": 28105,
+              "origin": "page"
+            },
+            {
+              "id": "p73",
+              "text": "The ice itself has a transparency of one meter depth.[citation needed ] That is why this season is popular for hiking, ice-walking, ice-skating, and bicycle riding.[107] An ice route around Olkhon is around 200 km.",
+              "start": 28783,
+              "origin": "page"
+            },
+            {
+              "id": "p74",
+              "text": "The ice season ends in mid-April. Owing to increasing temperatures ice starts to melt and becomes shallow and fragile, especially in places with strong under-ice flows. A range of factors contribute to an increased risk of falling through the ice towards the end of the season, resulting in multiple deaths in Russia each year, although exact data for Baikal are unknown.[108] Viktor Viktorovych Yanukovych, son of former Ukrainian President Viktor Yanukovych, reportedly died after his car fell through the ice while driving on Baikal in 2015.[109][110]",
+              "start": 28999,
+              "origin": "page"
+            },
+            {
+              "id": "p75",
+              "text": "Great Baikal Trail goes from Listvyanka to Bolshoe Goloustnoye along Lake Baikal coast.\n\nThe second tourist season is summer, which lets tourists dive deeper into virgin Baikal nature. Hiking trails become open,[111] many of them cross two mountain ranges: Baikal Range on the western side and Barguzin Range on the eastern side of Baikal.",
+              "start": 29555,
+              "origin": "page"
+            },
+            {
+              "id": "p76",
+              "text": "Small tourist vessels operate in the area, availing bird-watching, animal-watching (especially Baikal seal), and fishing. Water in the lake stays extremely cold in most places (does not exceed 10 Â°C most of the year), but in a few gulfs like Chivirkuy, it can be comfortable for swimming.[112]",
+              "start": 29896,
+              "origin": "page"
+            },
+            {
+              "id": "p77",
+              "text": "Olkhon's most-populated village Khuzhir is an ecotourist destination.[113] Baikal has always been popular in Russia and CIS-countries, but in 2014 Baikal saw an influx of visitors from China and Europe.[114]",
+              "start": 30191,
+              "origin": "page"
+            },
+            {
+              "id": "p78",
+              "text": "There are several technical dive centers near Lake Baikal that offer guided tours to interested divers. The oldest of these, Dive Center Sval, offers an annual camp to provide training at various levels.[115]",
+              "start": 30400,
+              "origin": "page"
+            },
+            {
+              "id": "p79",
+              "text": "The world record depth for freediving under ice was set by Alexey Molchanov in Lake Baikal in 2026 with a descent to 91m.[116]",
+              "start": 30610,
+              "origin": "page"
+            },
+            {
+              "id": "p80",
+              "text": "Environmental concerns\n\n[edit]\n\nEnvironmentalists have previously acknowledged pollution at Lake Baikal.[117][118][119] It faces a series of detrimental phenomena including the decline of the omul fish, the rapid growth of putrid algae and the death of endemic species of sponges across its area.[119] Environmental advocacy for the lake began in the late 1950s.[120] Since 2010, more than 15,000 metric tons of toxic waste have flowed into the lake.[citation needed ]",
+              "start": 30738,
+              "origin": "page"
+            },
+            {
+              "id": "p81",
+              "text": "Baykalsk Pulp and Paper Mill\n\n[edit]\n\nBaykalsk Pulp and Paper Mill in 2008",
+              "start": 31208,
+              "origin": "page"
+            },
+            {
+              "id": "p82",
+              "text": "The Baykalsk Pulp and Paper Mill was constructed in 1966, directly on the shoreline of Lake Baikal. The plant bleached paper using chlorine and discharged waste directly into Lake Baikal. The decision to construct the plant on Lake Baikal resulted in strong protests from Soviet scientists; according to them, the ultra-pure water of the lake was a significant resource and should have been used for innovative chemical production (for instance, the production of high-quality viscose for the aeronautics and space industries). The Soviet scientists felt that it was irrational to change Lake Baikal's water quality by beginning paper production on the shore.",
+              "start": 31284,
+              "origin": "page"
+            },
+            {
+              "id": "p83",
+              "text": "It was their position that it was also necessary to preserve endemic species of local biota, and to maintain the area around Lake Baikal as a recreation zone.[121] However, the objections of the Soviet scientists faced opposition from the industrial lobby and only after decades of protest, the plant was closed in November 2008 due to unprofitability.[122][123]",
+              "start": 31944,
+              "origin": "page"
+            },
+            {
+              "id": "p84",
+              "text": "On 4 January 2010, production was resumed. On 13 January 2010, Russian Prime Minister Vladimir Putin introduced changes in legislation legalising the operation of the plant; this action brought about a wave of protests from ecologists and local residents.[124] These changes were based on the determination Prime Minister Putin made through a visual verification of Lake Baikal's condition from a miniature submarine, where he said: \"I could see with my own eyesâ€”and scientists can confirmâ€”Baikal is in good condition and there is practically no pollution\".[125] Despite this, in September 2013, the mill underwent a final bankruptcy, with the last 800 workers slated to lose their jobs by 28 December 2013.[126] The mill has since shut down, though its reservoirs of lignin sludge remain an environmental hazard.[127][128]",
+              "start": 32308,
+              "origin": "page"
+            },
+            {
+              "id": "p85",
+              "text": "Cancelled East Siberiaâ€“Pacific Ocean oil pipeline\n\n[edit]\n\nThe lake in winter; its ice thick enough to support a 2004 Mitsubishi Pajero",
+              "start": 33133,
+              "origin": "page"
+            },
+            {
+              "id": "p86",
+              "text": "Russian oil pipelines state company Transneft[129] was planning to build a trunk pipeline that would have come within 800 m (2,600 ft) of the lake shore in a zone of substantial seismic activity. Environmental activists in Russia,[130] Greenpeace, Baikal pipeline opposition[131] and local citizens[132] were strongly opposed to these plans, due to the possibility of an accidental oil spill that might cause significant damage to the environment.",
+              "start": 33270,
+              "origin": "page"
+            },
+            {
+              "id": "p87",
+              "text": "According to the Transneft's president, numerous meetings with citizens near the lake were held in towns along the route, especially in Irkutsk.[133] Transneft agreed to alter its plans when Russian president Vladimir Putin ordered the company to consider an alternative route 40 kilometers (25 mi) to the north to avoid such ecological risks.[134] Transneft has since decided to move the pipeline away from Lake Baikal, so that it will not pass through any federal or republic natural reserves.[135][136] Work began on the pipeline two days after President Putin agreed to changing the route away from Lake Baikal.[137]",
+              "start": 33718,
+              "origin": "page"
+            },
+            {
+              "id": "p88",
+              "text": "Proposed uranium enrichment center\n\n[edit]\n\nIn 2006, the Russian government announced plans to build the world's first international uranium enrichment center at an existing nuclear facility in Angarsk, a city on the river Angara some 95 km (59 mi) downstream from the lake's shores. Critics and environmentalists argued it would be a disaster for the region and were urging the government to reconsider.[138]",
+              "start": 34340,
+              "origin": "page"
+            },
+            {
+              "id": "p89",
+              "text": "After enrichment, only 10% of the uranium-derived radioactive material would be exported to international customers,[138] leaving 90% near the Lake Baikal region for storage. Uranium tailings contain radioactive and toxic materials, which if improperly stored, are potentially dangerous to humans and can contaminate rivers and lakes.[138]",
+              "start": 34751,
+              "origin": "page"
+            },
+            {
+              "id": "p90",
+              "text": "The enrichment center was constructed in the 2010s.[139]\n\nChinese-owned bottled water plant\n\n[edit]\n\nChinese-owned AquaSib had been purchasing land alongside the lake and in 2019 started building a bottling plant and pipeline in the town of Kultuk. The goal was to export 190 million liters of water to China even though the lake had been experiencing historically low water levels. This spurred protests by the local population that the lake would be drained of its water, at which point the local government halted the plans pending analysis.[140][needs update]",
+              "start": 35092,
+              "origin": "page"
+            },
+            {
+              "id": "p91",
+              "text": "Other pollution sources\n\n[edit]\n\nAccording to The Moscow Times and Vice, an increasing number of an invasive species of algae thrive in the lake from hundreds of tons of liquid waste, including fuel and excrement, regularly disposed into the lake by tourist sites, and up to 25,000 tons of liquid waste are disposed of every year by local ships.[141][142]",
+              "start": 35657,
+              "origin": "page"
+            },
+            {
+              "id": "p92",
+              "text": "According to 19th-century traveler T. W. Atkinson, locals in the Lake Baikal Region held the belief that Jesus Christ had visited the area:",
+              "start": 36014,
+              "origin": "page"
+            },
+            {
+              "id": "p93",
+              "text": "The people have a tradition in connection with this region which they implicitly believe. They say \"that Christ visited this part of Asia and ascended this summit, whence he looked down on all the region around. After blessing the country to the northward, he turned towards the south, and looking across the Baikal, he waved his hand, exclaiming 'Beyond this there is nothing.' Thus they account for the sterility of Daouria, where it is said \"no corn will grow.\"[143]",
+              "start": 36155,
+              "origin": "page"
+            },
+            {
+              "id": "p94",
+              "text": "Lake Baikal has been celebrated in Russian folk songs. Two of these songs are known in Russia and its neighboring countries, such as Japan.",
+              "start": 36626,
+              "origin": "page"
+            },
+            {
+              "id": "p95",
+              "text": "\"Glorious Sea, Sacred Baikal\" (Đ¡Đ»Đ°Đ²Đ½Đ¾Đµ Đ¼ope, ÑĐ²ÑÑ‰ĐµĐ½Đ½Ñ‹Đ¹ Đ‘Đ°Đ¹ĐºĐ°Đ») is about a katorga fugitive. The lyrics as documented and edited in the 19th century by Dmitriy P. Davydov (1811â€“1888).[144] See \"Barguzin River\" for sample lyrics.",
+              "start": 36767,
+              "origin": "page"
+            },
+            {
+              "id": "p96",
+              "text": "\"The Wanderer\" (Đ‘Ñ€Đ¾Đ´ÑĐ³Đ°) is about a convict who had escaped from jail and was attempting to return home from Transbaikal.[145] The lyrics were collected and edited in the 20th century by Ivan Kondratyev.",
+              "start": 36996,
+              "origin": "page"
+            },
+            {
+              "id": "p97",
+              "text": "The latter song was a secondary theme song for the Soviet Union's second color film, Ballad of Siberia (1947; Đ¡ĐºĐ°Đ·Đ°Đ½Đ¸Đµ Đ¾ Đ·ĐµĐ¼Đ»Đµ Đ¡Đ¸Đ±Đ¸Ñ€ÑĐºĐ¾Đ¹).",
+              "start": 37201,
+              "origin": "page"
+            },
+            {
+              "id": "p98",
+              "text": "Chasm, an episode of the fiction anthology podcast Knifepoint Horror, is set in Lake Baikal.[146]\n\nShores of Baikal\n\nFrozen lake Baikal near Olkhon Island",
+              "start": 37341,
+              "origin": "page"
+            },
+            {
+              "id": "p99",
+              "text": "Cliffs on Olkhon Island\n\nA sandy beach in the Kabansky District\n\nThe river Turka at its mouth before joining Lake Baikal",
+              "start": 37497,
+              "origin": "page"
+            },
+            {
+              "id": "p100",
+              "text": "Cryptodepression\n\nRussian Far East\n\nSeven Wonders of Russia\n\nâ†‘ English: by-KAHL, by-KAL;[3] Russian: ĐĐ·ĐµÑ€Đ¾ Đ‘Đ°Đ¹ĐºĐ°Đ», romanized: Ă“zero BaykĂ¡l, pronounced [ËˆozÊ²ÉªrÉ™ bÉjËˆkal]; Buryat: Đ‘Đ°Đ¹Đ³Đ°Đ» Đ´Đ°Đ»Đ°Đ¹, romanized: Baigal dalai,[4] pronounced [b̀¥É›̀è¯ÊÉ™É« d̀¥ÉÉ«É›̀è¯].",
+              "start": 37619,
+              "origin": "page"
+            },
+            {
+              "id": "p101",
+              "text": "â†‘ Note the ice-covered north, while much of the south is already ice-free.\n\n1 2 3 4 5 6 \"A new bathymetric map of Lake Baikal. Morphometric Data. INTAS Project 99-1669. Ghent University, Ghent, Belgium; Consolidated Research Group on Marine Geosciences (CRG-MG), University of Barcelona, Spain; Limnological Institute of the Siberian Division of the Russian Academy of Sciences, Irkutsk, Russian Federation; State Science Research Navigation-Hydrographic Institute of the Ministry of Defense, St. Petersburg, Russian Federation\". Ghent University, Ghent, Belgium. Archived from the original on 25 December 2018. Retrieved 9 July 2009.",
+              "start": 37873,
+              "origin": "page"
+            },
+            {
+              "id": "p102",
+              "text": "â†‘ M.A. Grachev. \"On the present state of the ecological system of lake Baikal\". Limnological Institute, Siberian Division of the Russian Academy of Sciences. Archived from the original on 20 August 2011. Retrieved 9 July 2009.",
+              "start": 38509,
+              "origin": "page"
+            },
+            {
+              "id": "p103",
+              "text": "â†‘ \"Baikal\". Collins English Dictionary.\n\nâ†‘ Murphy, Dervla (2007). Silverland: A Winter Journey Beyond the Urals. London: John Murray. p. 173.",
+              "start": 38737,
+              "origin": "page"
+            },
+            {
+              "id": "p104",
+              "text": "â†‘ \"Deepest lakes in the World 2024\". The Times of India. 26 July 2024. ISSN 0971-8257. Retrieved 13 March 2025.\n\n1 2 3 \"The Oddities of Lake Baikal\". Alaska Science Forum. Archived from the original on 3 February 2007. Retrieved 7 January 2007.",
+              "start": 38880,
+              "origin": "page"
+            },
+            {
+              "id": "p105",
+              "text": "â†‘ \"Deepest Lake in the World\". geology.com. Retrieved 18 August 2007.\n\nâ†‘ Schwarzenbach, Rene P.; Philip M. Gschwend; Dieter M. Imboden (2003). Environmental Organic Chemistry (2 ed.). Wiley Interscience. p. 1052. ISBN 978-0-471-35053-8.",
+              "start": 39126,
+              "origin": "page"
+            },
+            {
+              "id": "p106",
+              "text": "â†‘ Tyus, Harold M. (2012). Ecology and Conservation of Fishes. CRC Press. p. 116. ISBN 978-1-4398-9759-1.\n\nâ†‘ Bright, Michael, ed. (2010). 1001 natural wonders: you must see before you die. preface by Koichiro Mastsuura (2009 ed.). London: Cassell Illustrated. p. 620. ISBN 978-1-84403-674-5.",
+              "start": 39364,
+              "origin": "page"
+            },
+            {
+              "id": "p107",
+              "text": "1 2 \"Lake Baikal â€“ A Touchstone for Global Change and Rift Studies\". United States Geological Survey. Archived from the original on 29 June 2012. Retrieved 3 January 2016.",
+              "start": 39656,
+              "origin": "page"
+            },
+            {
+              "id": "p108",
+              "text": "1 2 \"Lake Baikal â€“ UNESCO World Heritage Centre\". Retrieved 5 October 2012.\n\n1 2 3 \"Lake Baikal: Protection of a unique ecosystem\". ScienceDaily. 26 July 2017. Retrieved 16 January 2018.",
+              "start": 39829,
+              "origin": "page"
+            },
+            {
+              "id": "p109",
+              "text": "1 2 Jung, J.; Hojnowski, C.; Jenkins, H.; Ortiz, A.; Brinkley, C.; Cadish, L.; Evans, A.; Kissinger, P.; Ordal, L.; Osipova, S.; Smith, A.; Vredeveld, B.; Hodge, T.; Kohler, S.; Rodenhouse, N.; Moore, M. (2004). \"Diel vertical migration of zooplankton in Lake Baikal and its relationship to body size\" ( (PDF)). In Smirnov, A.I.; Izmest'eva, L.R. (eds.). Ecosystems and Natural Resources of Mountain Regions. Proceedings of the first international symposium on Lake Baikal: The current state of the surface and underground hydrosphere in mountainous areas. \"Nauka\", Novosibirsk, Russia. pp. 131â€“140. Archived from the original on 15 June 2011. Retrieved 9 August 2009.",
+              "start": 40017,
+              "origin": "page"
+            },
+            {
+              "id": "p110",
+              "text": "â†‘ World, Beautiful (8 May 2017). \"Lake Baikal Facts & Information, Russia - Beautiful World Travel Guide\". Facts & Information - Beautiful World Travel Guide. Retrieved 18 March 2025.",
+              "start": 40687,
+              "origin": "page"
+            },
+            {
+              "id": "p111",
+              "text": "â†‘ S. Hudgins (2003). The Other Side of Russia: A Slice of Life in Siberia and the Russian Far East. Texas A&M University Press. Retrieved 9 August 2009.",
+              "start": 40872,
+              "origin": "page"
+            },
+            {
+              "id": "p112",
+              "text": "â†‘ M. Hammer; T. Karafet (1995). \"DNA & the peopling of Siberia\". Smithsonian Institution. Archived from the original on 24 December 2015. Retrieved 9 August 2009.",
+              "start": 41026,
+              "origin": "page"
+            },
+            {
+              "id": "p113",
+              "text": "â†‘ Fefelov, I.; Tupitsyn, I. (August 2004). \"Waders of the Selenga delta, Lake Baikal, eastern Siberia\" (PDF). Wader Study Group Bulletin. 104: 66â€“78. Retrieved 9 August 2009.",
+              "start": 41190,
+              "origin": "page"
+            },
+            {
+              "id": "p114",
+              "text": "â†‘ Erbajeva, Margarita A.; Khenzykhenova, Fedora I.; Alexeeva, Nadezhda V. (January 2013). \"Aridization of the Transbaikalia in the context of global events during the Pleistocene and its effect on the evolution of small mammals\". Quaternary International. 284: 45â€“52. Bibcode:2013QuInt.284...45E. doi:10.1016/j.quaint.2011.12.024.",
+              "start": 41366,
+              "origin": "page"
+            },
+            {
+              "id": "p115",
+              "text": "â†‘ \"Lake Baikal â€“ World Heritage Site\". World Heritage. Retrieved 13 January 2007.\n\nâ†‘ Hubbard and Bradley (16 January 2024). \"M5.4 earthquake below Lake Baikal\". Earthquake Insights. Retrieved 16 January 2024.",
+              "start": 41698,
+              "origin": "page"
+            },
+            {
+              "id": "p116",
+              "text": "â†‘ Kravchinsky, Vadim A; Krainov, Mikhail A; Evans, Michael E; Peck, John A; King, John W; Kuzmin, Mikhail I; Sakai, Hideo; Kawai, Takayoshi; Williams, Douglas F (June 2003). \"Magnetic record of Lake Baikal sediments: chronological and paleoclimatic implication for the last 6.7 Myr\". Palaeogeography, Palaeoclimatology, Palaeoecology. 195 (3â€“4): 281â€“298. Bibcode:2003PPP...195..281K. doi:10.1016/S0031-0182(03)00362-6.",
+              "start": 41908,
+              "origin": "page"
+            },
+            {
+              "id": "p117",
+              "text": "â†‘ Kravchinsky, Vadim A.; Evans, Michael E.; Peck, John A.; Sakai, Hideo; Krainov, Mikhail A.; King, John W.; Kuzmin, Mikhail I. (July 2007). \"A 640 kyr geomagnetic and palaeoclimatic record from Lake Baikal sediments\". Geophysical Journal International. 170 (1): 101â€“116. Bibcode:2007GeoJI.170..101K. doi:10.1111/j.1365-246X.2007.03411.x.",
+              "start": 42328,
+              "origin": "page"
+            },
+            {
+              "id": "p118",
+              "text": "â†‘ Kuzmin, M. I.; Geletiy, V. F.; Kalmychkov, G.; Kuznetsov, F. A.; Larionov, E. G.; Manakov, A. Yu.; Mironov, Yu. I.; Smoljakov, B. S.; Dyadin, Yu. A.; Duchkov, A. D.; Bazin, N. M.; Mahov, G. M. (January 2000). \"The First Discovery of the Gas Hydrates in the Sediments of the Lake Baikal\". Annals of the New York Academy of Sciences. 912 (1): 112â€“115. Bibcode:2000NYASA.912..112K. doi:10.1111/j.1749-6632.2000.tb06764.x.",
+              "start": 42668,
+              "origin": "page"
+            },
+            {
+              "id": "p119",
+              "text": "â†‘ M. Vanneste; M. De Batist; A. Golmshtok; A. Kremlev; W. Versteeg (2001). \"Multi-frequency seismic study of gas hydrate-bearing sediments in Lake Baikal, Siberia\". Marine Geology. 172 (1): 1â€“21. Bibcode:2001MGeol.172....1V. doi:10.1016/S0025-3227(00)00117-1.",
+              "start": 43090,
+              "origin": "page"
+            },
+            {
+              "id": "p120",
+              "text": "â†‘ P. Van Rensbergen; M. De Batist; J. Klerkx; R. Hus; J. Poort; M. Vanneste; N. Granin; O. Khlystov; P. Krinitsky (2002). \"Sublacustrine mud volcanoes and methane seeps caused by dissociation of gas hydrates in Lake Baikal\". Geology. 30 (7): 631â€“634. Bibcode:2002Geo....30..631V. doi:10.1130/0091-7613(2002)030<0631:SMVAMS>2.0.CO;2.",
+              "start": 43351,
+              "origin": "page"
+            },
+            {
+              "id": "p121",
+              "text": "â†‘ \"Lake Baikal: the great blue eye of Siberia\". CNN. Archived from the original on 11 October 2006. Retrieved 21 October 2006.",
+              "start": 43685,
+              "origin": "page"
+            },
+            {
+              "id": "p122",
+              "text": "â†‘ Touchart, Laurent (2012), \"Baikal, Lake\", in Bengtsson, Lars; Herschy, Reginald W.; Fairbridge, Rhodes W. (eds.), Encyclopedia of Lakes and Reservoirs, Encyclopedia of Earth Sciences Series, Dordrecht: Springer Netherlands, pp. 83â€“91, doi:10.1007/978-1-4020-4410-6_50, ISBN 978-1-4020-4410-6",
+              "start": 43813,
+              "origin": "page"
+            },
+            {
+              "id": "p123",
+              "text": "1 2 3 4 5 6 7 8 9 10 11 Freshwater Ecoregions of the World (2008). Lake Baikal. Archived 3 March 2016 at the Wayback Machine Retrieved 16 July 2014.",
+              "start": 44108,
+              "origin": "page"
+            },
+            {
+              "id": "p124",
+              "text": "â†‘ Hutter; Yongqi; Chubarenko (2011). Physics of Lakes: Foundation of the Mathematical and Physical Background. Vol. 1. Springer. p. 11. ISBN 978-3-642-15178-1.",
+              "start": 44258,
+              "origin": "page"
+            },
+            {
+              "id": "p125",
+              "text": "â†‘ \"Unique body of water\". Black Sea Scene. Retrieved 5 March 2018.\n\n1 2 \"Ice Conditions\". bww.irk.ru. Retrieved 8 June 2017.",
+              "start": 44419,
+              "origin": "page"
+            },
+            {
+              "id": "p126",
+              "text": "â†‘ \"Baikal seal\". baikal.ru. Retrieved 9 June 2017.\n\n1 2 3 4 5 6 Gurulev, S.A. \"Temperature of Lake Baikal Water\". bww.irk.ru. Retrieved 8 June 2017.",
+              "start": 44545,
+              "origin": "page"
+            },
+            {
+              "id": "p127",
+              "text": "1 2 Pomazkina, G.; L. Kravtsova; E. Sorokovikova (2012). \"Structure of epiphyton communities on Lake Baikal submerged macrophytes\". Limnological Review. 12 (1): 19â€“27. doi:10.2478/v10194-011-0041-1.",
+              "start": 44695,
+              "origin": "page"
+            },
+            {
+              "id": "p128",
+              "text": "â†‘ C. Michael Hogan. 2009. Marsh Thistle: Cirsium palustre, GlobalTwitcher.com, ed. N. StrĂ¶mberg Archived 13 December 2012 at the Wayback Machine",
+              "start": 44895,
+              "origin": "page"
+            },
+            {
+              "id": "p129",
+              "text": "1 2 3 4 5 6 7 Mackay, A.; R. Flower; L. Granina (2002). \"Lake Baikal\". In Shahgedanova, M. (ed.). The Physical Geography of Northern Eurasia. Oxford University Press. pp. 403â€“421. ISBN 978-0-19-823384-8.",
+              "start": 45041,
+              "origin": "page"
+            },
+            {
+              "id": "p130",
+              "text": "â†‘ Peter Saundry. 2010. Baikal seal. Encyclopedia of Earth. Topic ed. C. Michael Hogan, Ed. in chief C. NCSE, Washington D.C.",
+              "start": 45246,
+              "origin": "page"
+            },
+            {
+              "id": "p131",
+              "text": "â†‘ \"Wildlife of Lake Baikal\". bww.irk.ru. Retrieved 9 June 2017.\n\nâ†‘ Sipko P.T.. 2009. European bison in Russia â€“ past, present and future (pdf). the European Bison Conservation Newsletter Vol 2 (2009). pp.148â€“159. the Institute of Problems Ecology and Evolution RAS. Retrieved on 31 March 2017",
+              "start": 45372,
+              "origin": "page"
+            },
+            {
+              "id": "p132",
+              "text": "â†‘ \"Đ–Đ¸Đ²Đ¾Ñ‚Đ½Ñ‹Đ¹ Đ¼Đ¸Ñ€ Đ‘Đ°Đ¹ĐºĐ°Đ»Đ°. ĐĐ·ĐµÑ€Đ¾ Đ‘Đ°Đ¹ĐºĐ°Đ»: ÑĐºĐ¾Đ»Đ¾Đ³Đ¸Ñ. ĐĐ·ĐµÑ€Đ¾ Đ‘Đ°Đ¹ĐºĐ°Đ». ĐŸÑ€Đ¸Ñ€Đ¾Đ´Đ°. ĐŸÑ€ĐµÑĐ½Đ¾Đ²Đ¾Đ´Đ½Ñ‹Đµ Đ²Đ¾Đ´Đ¾ĐµĐ¼Ñ‹, Ñ€Đ°ÑÑ‚Đ¸Ñ‚ĐµĐ»ÑŒĐ½Đ¾ÑÑ‚ÑŒ, Đ¶Đ¸Đ²Đ¾Ñ‚Đ½Ñ‹Đ¹ Đ¼Đ¸Ñ€\". zooeco.com. Retrieved 30 June 2018.",
+              "start": 45666,
+              "origin": "page"
+            },
+            {
+              "id": "p133",
+              "text": "â†‘ Flint, V.E.; R.L. Boehme; Y.V. Kostin; A.A. Kuznetsov (1984). Birds of the USSR. Princeton University Press. p. 38. ISBN 0-691-02430-8.",
+              "start": 45828,
+              "origin": "page"
+            },
+            {
+              "id": "p134",
+              "text": "â†‘ BirdLife International (2016). \"Locustella davidi\". IUCN Red List of Threatened Species. 2016 e.T22732200A95043817. doi:10.2305/IUCN.UK.2016-3.RLTS.T22732200A95043817.en. Retrieved 12 November 2021.",
+              "start": 45967,
+              "origin": "page"
+            },
+            {
+              "id": "p135",
+              "text": "1 2 Froese, Rainer; Pauly, Daniel, eds. (2014). \"Thymallus baikalensis\". FishBase.\n\n1 2 Froese, Rainer; Pauly, Daniel, eds. (2014). \"Thymallus brevipinnis\". FishBase.",
+              "start": 46169,
+              "origin": "page"
+            },
+            {
+              "id": "p136",
+              "text": "1 2 FishBase: Species in Lake Baikal. Retrieved 6 April 2017.\n\nâ†‘ Kontula, Tytti; Kirilchik, Sergei V.; VĂ¤inĂ¶lĂ¤, Risto (2003). \"Endemic diversification of the monophyletic cottoid fish species flock in Lake Baikal explored with mtDNA sequencing\". Molecular Phylogenetics and Evolution. 27 (1): 143â€“155. Bibcode:2003MolPE..27..143K. doi:10.1016/S1055-7903(02)00376-7. PMID 12679079.",
+              "start": 46337,
+              "origin": "page"
+            },
+            {
+              "id": "p137",
+              "text": "â†‘ Hunt, David M; Fitzgibbon, Jude; Slobodyanyuk, Sergey J; Bowmaker, James K; Dulai, Kanwaljit S (December 1997). \"Molecular Evolution of the Cottoid Fish Endemic to Lake Baikal Deduced from Nuclear DNA Evidence\". Molecular Phylogenetics and Evolution. 8 (3): 415â€“422. Bibcode:1997MolPE...8..415H. doi:10.1006/mpev.1997.0428. PMID 9417898.",
+              "start": 46719,
+              "origin": "page"
+            },
+            {
+              "id": "p138",
+              "text": "â†‘ Pastukhov, V.D: Lake Baikal Seals â€“ NERPA. Retrieved 19 July 2014.\n\nâ†‘ Froese, Rainer; Pauly, Daniel, eds. (2014). \"Coregonus baicalensis\". FishBase.",
+              "start": 47060,
+              "origin": "page"
+            },
+            {
+              "id": "p139",
+              "text": "â†‘ Baikal.ru: Baikal grayling. Retrieved 19 July 2014.\n\nâ†‘ Baikal.ru: Baikal sturgeon. Retrieved 19 July 2014.\n\nâ†‘ Rivarola-Duarte, Lorena; Otto, Christian; JĂ¼hling, Frank; Schreiber, Stephan; Bedulina, Daria; Jakob, Lena; Gurkov, Anton; Axenov-Gribanov, Denis; Sahyoun, Abdullah H.; Lucassen, Magnus; HackermĂ¼ller, JĂ¶rg; Hoffmann, Steve; Sartoris, Franz; PĂ¶rtner, Hans-Otto; Timofeyev, Maxim; Luckenbach, Till; Stadler, Peter F. (May 2014). \"A first Glimpse at the genome of the Baikalian amphipod Eulimnogammarus verrucosus\". Journal of Experimental Zoology Part B: Molecular and Developmental Evolution. 322 (3): 177â€“189. Bibcode:2014JEZB..322..177R. doi:10.1002/jez.b.22560. PMID 24677529.",
+              "start": 47212,
+              "origin": "page"
+            },
+            {
+              "id": "p140",
+              "text": "1 2 Sherbakov, D.Yu.; Kamaltynov, R.M.; Ogarkov, O.B.; Verheyen, E. (October 1998). \"Patterns of Evolutionary Change in Baikalian Gammarids Inferred from DNA Sequences (Crustacea, Amphipoda)\". Molecular Phylogenetics and Evolution. 10 (2): 160â€“167. Bibcode:1998MolPE..10..160S. doi:10.1006/mpev.1997.0482. PMID 9878227.",
+              "start": 47904,
+              "origin": "page"
+            },
+            {
+              "id": "p141",
+              "text": "â†‘ \"Oxygen boosts polar giants\". BBC News. 13 May 1999.\n\n1 2 Daneliya, Mikhail E.; Kamaltynov, Ravil M.; VĂ¤inĂ¶lĂ¤, Risto (November 2011). \"Phylogeography and systematics of Acanthogammarus s. str., giant amphipod crustaceans from Lake Baikal\". Zoologica Scripta. 40 (6): 623â€“637. doi:10.1111/j.1463-6409.2011.00490.x.",
+              "start": 48225,
+              "origin": "page"
+            },
+            {
+              "id": "p142",
+              "text": "â†‘ \"Trends in the evolution of Baikal amphipods and evolutionary parallels with some marine malacostracan faunas\". Ancient Lakes: Biodiversity, Ecology and Evolution. Advances in Ecological Research. Vol. 31. 2000. pp. 197â€“220. doi:10.1016/S0065-2504(00)31013-3. ISBN 978-0-12-013931-6.",
+              "start": 48542,
+              "origin": "page"
+            },
+            {
+              "id": "p143",
+              "text": "â†‘ Yudinceva, Anzhelika; Bukin, Yurij; Romanova, Elena (31 August 2025). \"Correlation between body length and habitat depth in endemic amphipods of Lake Baikal\". Limnology and Freshwater Biology: 761â€“779. doi:10.31951/2658-3518-2025-A-4-761.",
+              "start": 48829,
+              "origin": "page"
+            },
+            {
+              "id": "p144",
+              "text": "â†‘ Schram, Frederick R.; Koenemann, Stefan (2 November 2021). Evolution and Phylogeny of Pancrustacea: A Story of Scientific Method. Oxford University Press. ISBN 978-0-19-009598-7 â€“ via Google Books.",
+              "start": 49071,
+              "origin": "page"
+            },
+            {
+              "id": "p145",
+              "text": "â†‘ \"A new obligate groundwater species of Asellus (Isopoda, Asellidae) from Iran\".\n\nâ†‘ Thiel, Martin; Poore, Gary (18 June 2020). Evolution and Biogeography: Volume 8. Oxford University Press. ISBN 978-0-19-009497-3 â€“ via Google Books.",
+              "start": 49272,
+              "origin": "page"
+            },
+            {
+              "id": "p146",
+              "text": "â†‘ \"Đ—Đ¾Đ¾Đ¿Đ»Đ°Đ½ĐºÑ‚Đ¾Đ½ Đ² ÑĐºĐ¾ÑĐ¸ÑÑ‚ĐµĐ¼Đµ Đ¾Đ·ĐµÑ€Đ° Đ‘Đ°Đ¹ĐºĐ°Đ» / Đ Đ‘Đ°Đ¹ĐºĐ°Đ»Đµ.Ñ€Ñƒ â€“ Đ‘Đ°Đ¹ĐºĐ°Đ». ĐĐ°ÑƒÑ‡Đ½Đ¾ Đ¸ Đ¿Đ¾Đ¿ÑƒĐ»ÑÑ€Đ½Đ¾\". Baikal.mobi. Archived from the original on 30 September 2011. Retrieved 2 January 2012.",
+              "start": 49507,
+              "origin": "page"
+            },
+            {
+              "id": "p147",
+              "text": "â†‘ ĐŸĐµĐ½ÑŒĐºĐ¾Đ²Đ° Đ.Đ“. (1997). Đ—Đ¾Đ¾Đ¿Đ»Đ°Đ½ĐºÑ‚Đ¾Đ½ Đ² ÑĐºĐ¾ÑĐ¸ÑÑ‚ĐµĐ¼Đµ Đ¾Đ·ĐµÑ€Đ° Đ‘Đ°Đ¹ĐºĐ°Đ» (in Russian). ĐŸÑ€Đ¾Đ±Đ». ÑĐ¾Ñ…Ñ€Đ°Đ½ĐµĐ½Đ¸Ñ Đ±Đ¸Đ¾Đ». Ñ€Đ°Đ·Đ½Đ¾Đ¾Đ±Ñ€Đ°Đ·Đ¸Ñ Đ®Đ¶. Đ¡Đ¸Đ±. : 1 ĐœĐµĐ¶Ñ€ĐµĐ³Đ¸Đ¾Đ½. Đ½Đ°ÑƒÑ‡.-Đ¿Ñ€Đ°ĐºÑ‚. ĐºĐ¾Đ½Ñ„., ĐĐµĐ¼ĐµÑ€Đ¾Đ²Đ¾, 19-22 Đ¼Đ°Ñ, 1997. Kemerovo: Đ˜Ñ€ĐºÑƒÑ‚ÑĐºĐ¸Đ¹ Đ³Đ¾ÑÑƒĐ´Đ°Ñ€ÑÑ‚Đ²ĐµĐ½Đ½Ñ‹Đ¹ Đ¿ĐµĐ´Đ°Đ³Đ¾Đ³Đ¸Ñ‡ĐµÑĐºĐ¸Đ¹ Đ¸Đ½ÑÑ‚Đ¸Ñ‚ÑƒÑ‚. p. 87. Archived from the original on 19 April 2008. Retrieved 15 May 2008.",
+              "start": 49683,
+              "origin": "page"
+            },
+            {
+              "id": "p148",
+              "text": "â†‘ \"Sacred Sea: A Journey to Lake Baikal - PDF Free Download\". epdf.pub.\n\nâ†‘ Sheveleva, N G; Mirabdullayev, I M; Neronova, S Y (2022). \"Cladocera species (Crustacea, Branchiopoda) in the littoral zone of Lake Baikal: some representatives of Daphniidae families\". IOP Conference Series: Earth and Environmental Science. 962 (1) 012034. Bibcode:2022E&ES..962a2034S. doi:10.1088/1755-1315/962/1/012034. ProQuest 2618592558.",
+              "start": 50004,
+              "origin": "page"
+            },
+            {
+              "id": "p149",
+              "text": "1 2 3 4 Karanovic, Ivana; Sitnikova, Tatiana Ya. (19 June 2017). \"Morphological and molecular diversity of Lake Baikal candonid ostracods, with description of a new genus\". ZooKeys (684): 19â€“56. Bibcode:2017ZooK..684...19K. doi:10.3897/zookeys.684.13249. PMC 5523182. PMID 28769732.",
+              "start": 50424,
+              "origin": "page"
+            },
+            {
+              "id": "p150",
+              "text": "â†‘ Martens, Koen; SchĂ¶n, Isa; Meisch, Claude; Horne, David J. (January 2008). \"Global diversity of ostracods (Ostracoda, Crustacea) in freshwater\". Hydrobiologia. 595 (1): 185â€“193. Bibcode:2008HyBio.595..185M. doi:10.1007/s10750-007-9245-4.",
+              "start": 50708,
+              "origin": "page"
+            },
+            {
+              "id": "p151",
+              "text": "â†‘ Karanovic, Ivana; Sitnikova, Tatiana Ya. (September 2017). \"Phylogenetic position and age of Lake Baikal candonids (Crustacea, Ostracoda) inferred from multigene sequence analyzes and molecular dating\". Ecology and Evolution. 7 (17): 7091â€“7103. Bibcode:2017EcoEv...7.7091K. doi:10.1002/ece3.3159. PMC 5587501. PMID 28904786.",
+              "start": 50949,
+              "origin": "page"
+            },
+            {
+              "id": "p152",
+              "text": "â†‘ SchĂ¶n, Isa; Pieri, Valentina; Sherbakov, Dimtry Yu; Martens, Koen (October 2017). \"Cryptic diversity and speciation in endemic Cytherissa (Ostracoda, Crustacea) from Lake Baikal\". Hydrobiologia. 800 (1): 61â€“79. Bibcode:2017HyBio.800...61S. doi:10.1007/s10750-017-3259-3.",
+              "start": 51277,
+              "origin": "page"
+            },
+            {
+              "id": "p153",
+              "text": "1 2 3 Sitnikova, T.Y. (2006). \"Endemic gastropod distribution in Baikal\". Hydrobiologia. 568 (S1): 207â€“211. Bibcode:2006HyBio.568..207S. doi:10.1007/s10750-006-0313-y. S2CID 35020631.",
+              "start": 51551,
+              "origin": "page"
+            },
+            {
+              "id": "p154",
+              "text": "1 2 Baikal.ru: Gastropoda. Retrieved 17 July 2014.\n\nâ†‘ Slugina, Z.V. (2006). \"Endemic Bivalvia in ancient lakes\". Hydrobiologia. 568 (S1): 213â€“217. Bibcode:2006HyBio.568..213S. doi:10.1007/s10750-006-0312-z.",
+              "start": 51736,
+              "origin": "page"
+            },
+            {
+              "id": "p155",
+              "text": "â†‘ Slugina; Starobogatov; and Korniushin (1994). Bivalves (Bivalvia) of Lake Baikal. Ruthenica 4(2): 111â€“146.\n\n1 2 3 Segers, H.; and Martens, K; editors (2005). The Diversity of Aquatic Ecosystems. pp. 43â€“44. Developments in Hydrobiology. Aquatic Biodiversity. ISBN 1-4020-3745-7",
+              "start": 51944,
+              "origin": "page"
+            },
+            {
+              "id": "p156",
+              "text": "â†‘ Kaygorodova, Irina A.; Pronin, Nikolay M. (January 2013). \"New Records of Lake Baikal Leech Fauna: Species Diversity and Spatial Distribution in Chivyrkuy Gulf\". The Scientific World Journal. 2013 (1) 206590. doi:10.1155/2013/206590. PMC 3690781. PMID 23844382.",
+              "start": 52224,
+              "origin": "page"
+            },
+            {
+              "id": "p157",
+              "text": "1 2 Baikal.ru: Flatworms (Plathelminthes). Retrieved 7 June 2017.\n\n1 2 3 Kaluzhnaya, Oxana V.; Belikov, Sergey I.; SchrĂ¶der, Heinz C.; Rothenberger, Matthias; Zapf, Stefan; Kaandorp, Jaap A.; Borejko, Alexandra; MĂ¼ller, Isabel M.; MĂ¼ller, Werner E. G. (March 2005). \"Dynamics of skeleton formation in the Lake Baikal sponge Lubomirskia baicalensis. Part I. Biological and biochemical studies\". Naturwissenschaften. 92 (3): 128â€“133. Bibcode:2005NW.....92..128K. doi:10.1007/s00114-004-0599-4. PMID 15655662.",
+              "start": 52489,
+              "origin": "page"
+            },
+            {
+              "id": "p158",
+              "text": "â†‘ Paradina; Kulikova; Suturin; and Saibatalova (2003). The Distribution of Chemical Elements in Sponges of the Family Lubomirskiidae in Lake Baikal. International Symposium â€“ Speciation in Ancient Lakes, SIAL III â€“ Irkutsk 2002. Berliner PalĂ¤obiologische Abhandlungen 4: 151â€“157.",
+              "start": 52997,
+              "origin": "page"
+            },
+            {
+              "id": "p159",
+              "text": "â†‘ de Voogd, N.J.; Alvarez, B.; Boury-Esnault, N.; Carballo, J.L.; CĂ¡rdenas, P.; DĂ­az, M.-C.; Dohrmann, M.; Downey, R.; Hajdu, E.; Hooper, J.N.A.; Kelly, M.; Klautau, M.; Manconi, R.; Morrow, C.C. Pisera, A.B.; RĂ­os, P.; RĂ¼tzler, K.; SchĂ¶nberg, C.; Vacelet, J.; van Soest, R.W.M. (2021). \"Lubomirskiidae Weltner, 1895\". WoRMS. World Register of Marine Species. Retrieved 24 November 2021.{{cite web}}: CS1 maint: multiple names: authors list (link)",
+              "start": 53278,
+              "origin": "page"
+            },
+            {
+              "id": "p160",
+              "text": "â†‘ J, Kenny, Nathan; Bruna, Plese; Ana, Riesgo; B, Itskovich, Valeria (1 November 2019). \"Symbiosis, Selection, and Novelty: Freshwater Adaptation in the Unique Sponges of Lake Baikal\". Molecular Biology and Evolution. 36 (11): 2462â€“2480. doi:10.1093/molbev/msz151. PMC 6805232. PMID 31236592.{{cite journal}}: CS1 maint: multiple names: authors list (link)",
+              "start": 53727,
+              "origin": "page"
+            },
+            {
+              "id": "p161",
+              "text": "â†‘ Belikov; Kaluzhnaya; SchrĂ¶der; MĂ¼ller; and MĂ¼ller (2007). Lake Baikal endemic sponge Lubomirskia baikalensis: structure and organization of the gene family of silicatein and its role in morphogenesis. Porifera Research: Biodiversity, Innovation and Sustainability, pp. 179â€“188.",
+              "start": 54085,
+              "origin": "page"
+            },
+            {
+              "id": "p162",
+              "text": "â†‘ Kozhov, M. Lake Baikal and Its Life (1963). Monographiae Biologicae. Vol. 11. pp. 63â€“67. ISBN 978-94-015-7388-7.\n\nâ†‘ Masuda, Yoshiki (2009). \"Studies on the Taxonomy and Distribution of Freshwater Sponges in Lake Baikal\". Biosilica in Evolution, Morphogenesis, and Nanobiotechnology. Progress in Molecular and Subcellular Biology. Vol. 47. pp. 81â€“110. doi:10.1007/978-3-540-88552-8_4. ISBN 978-3-540-88551-1. PMID 19198774.",
+              "start": 54366,
+              "origin": "page"
+            },
+            {
+              "id": "p163",
+              "text": "â†‘ Lincoln, W.B. (2007). The Conquest of a Continent: Siberia and the Russians. Cornell University Press. p. 246. ISBN 978-0-8014-8922-8.",
+              "start": 54792,
+              "origin": "page"
+            },
+            {
+              "id": "p164",
+              "text": "â†‘ Chang, Chun-shu (2007). The Rise of the Chinese Empire: Nation, State, and Imperialism in Early China, ca. 1600 B.C.-A.D. 8. University of Michigan Press. p. 264. ISBN 978-0-472-11533-4.",
+              "start": 54930,
+              "origin": "page"
+            },
+            {
+              "id": "p165",
+              "text": "â†‘ Lincoln, W. Bruce (2007). The Conquest of a Continent: Siberia and the Russians. Cornell University Press. p. 246. ISBN 978-0-8014-8922-8.",
+              "start": 55120,
+              "origin": "page"
+            },
+            {
+              "id": "p166",
+              "text": "â†‘ George V. Lantzeff and Richard A. Price, 'Eastward to Empire', 1973\n\nâ†‘ ĐÑ‚ĐºÑ€Ñ‹Ñ‚Đ¸Đµ Đ ÑƒÑÑĐºĐ¸Đ¼Đ¸ Đ¡Ñ€ĐµĐ´Đ½ĐµĐ¹ Đ˜ Đ’Đ¾ÑÑ‚Đ¾Ñ‡Đ½Đ¾Đ¹ Đ¡Đ¸Đ±Đ¸Ñ€Đ¸ (in Russian). Randewy.ru. Retrieved 2 January 2012.",
+              "start": 55262,
+              "origin": "page"
+            },
+            {
+              "id": "p167",
+              "text": "â†‘ Raymond H. Fisher, The Voyage of Semon Dezhnev, The Haklyut Society, 1981, p. 246, ISBN 0904180123.\n\nâ†‘ \"Research of the Baikal\". Irkutsk.org. 18 January 2006. Retrieved 2 January 2012.",
+              "start": 55433,
+              "origin": "page"
+            },
+            {
+              "id": "p168",
+              "text": "â†‘ Tooke, William (1800). View of the Russian empire during the reign of Catharine the Second, and to the close of the eighteenth century. Printed by A. Strahan, for T. N. Longman and O. Rees. p. 203.",
+              "start": 55621,
+              "origin": "page"
+            },
+            {
+              "id": "p169",
+              "text": "â†‘ \"On the Baikal Sea I was in a shipwreck again\" (ĐĐ° Đ‘Đ°Đ¹ĐºĐ°Đ»Đ¾Đ²Đµ Đ¼Đ¾Ñ€Đµ Đ¿Đ°ĐºĐ¸ Ñ‚Đ¾Đ½ÑƒĐ»), in the Life of Protopope Avvakum, Written by Himself (Đ–Đ¸Ñ‚Đ¸Đµ Đ¿Ñ€Đ¾Ñ‚Đ¾Đ¿Đ¾Đ¿Đ° ĐĐ²Đ²Đ°ĐºÑƒĐ¼Đ°, Đ¸Đ¼ ÑĐ°Đ¼Đ¸Đ¼ Đ½Đ°Đ¿Đ¸ÑĐ°Đ½Đ½Đ¾Đµ)",
+              "start": 55822,
+              "origin": "page"
+            },
+            {
+              "id": "p170",
+              "text": "â†‘ L. Bagrov (1964). International Society for the History of Cartography (ed.). Imago mundi. Vol. 1. Brill Archive. p. 115.",
+              "start": 56005,
+              "origin": "page"
+            },
+            {
+              "id": "p171",
+              "text": "â†‘ Lake Baikal: Siberia's Great Lake, ISBN 978-1-84162-294-1, p. 4.\n\nâ†‘ \"Irkutsk Hydroelectric Power Station History\". Irkutskenergo. Archived from the original on 25 March 2013. Retrieved 7 September 2010.",
+              "start": 56130,
+              "origin": "page"
+            },
+            {
+              "id": "p172",
+              "text": "â†‘ Đ‘Đ°Đ¹ĐºĐ°Đ»ÑŒÑĐºĐ¸Đ¹ Đ¸ÑÑĐ»ĐµĐ´Đ¾Đ²Đ°Ñ‚ĐµĐ»ÑŒÑĐºĐ¸Đ¹ Ñ†ĐµĐ½Ñ‚Ñ€ (Baikal Research Centre; in Russian). baikal-research.org\n\n1 2 \"Russians in landmark Baikal dive\". BBC News. 29 July 2008. Retrieved 4 April 2010.",
+              "start": 56336,
+              "origin": "page"
+            },
+            {
+              "id": "p173",
+              "text": "â†‘ Gallant, Jeffrey (29 July 2008) \"Russian submersible dives in Lake Baikal do not establish new freshwater depth record\". Archived from the original on 22 September 2008. Retrieved 4 June 2009.{{cite web}}: CS1 maint: bot: original URL status unknown (link). DivingAlmanac.com",
+              "start": 56522,
+              "origin": "page"
+            },
+            {
+              "id": "p174",
+              "text": "â†‘ \"Submarines to plumb deepest lake\". express.co.uk. PA News. 19 July 2008.\n\nâ†‘ Barry, Ellen (23 May 2011). \"A Rugged Guys' heart to heart\". International Herald Tribune.",
+              "start": 56801,
+              "origin": "page"
+            },
+            {
+              "id": "p175",
+              "text": "â†‘ \"Baikal Lake Neutrino Telescope\". Baikalweb. 6 January 2005. Archived from the original on 31 August 2010. Retrieved 30 July 2008.",
+              "start": 56972,
+              "origin": "page"
+            },
+            {
+              "id": "p176",
+              "text": "â†‘ \"Lake Baikal\". Global Great Lakes. Archived from the original on 27 February 2014. Retrieved 23 February 2014.\n\n1 2 Tom Esslemont (7 September 2007). \"\"Pearl of Siberia\" draws investors\". BBC News. Retrieved 4 December 2007.",
+              "start": 57106,
+              "origin": "page"
+            },
+            {
+              "id": "p177",
+              "text": "â†‘ Centre, UNESCO World Heritage. \"Lake Baikal\". UNESCO World Heritage Centre. Retrieved 13 March 2025.\n\nâ†‘ Daniil, Timin. \"Driving on frozen Lake Baikal in the winter\". Russian blogger.",
+              "start": 57334,
+              "origin": "page"
+            },
+            {
+              "id": "p178",
+              "text": "â†‘ \"Lake Baikal Travel Guide â€“ Top Ten Attractions on Lake Baikal\". 23 November 2017.\n\nâ†‘ \"A Winter Bikepacking Journey Across Lake Baikal\". BIKEPACKING.com. 18 May 2020. Retrieved 18 January 2021.",
+              "start": 57520,
+              "origin": "page"
+            },
+            {
+              "id": "p179",
+              "text": "â†‘ Sharma, Sapna; Blagrave, Kevin; Watson, Simon R.; O'Reilly, Catherine M.; Batt, Ryan; Magnuson, John J.; Clemens, Tessa; Denfeld, Blaize A.; Flaim, Giovanna; Grinberga, Laura; Hori, Yukari (18 November 2020). \"Increased winter drownings in ice-covered regions with warmer winters\". PLOS ONE. 15 (11) e0241222. Bibcode:2020PLoSO..1541222S. doi:10.1371/journal.pone.0241222. ISSN 1932-6203. PMC 7673519. PMID 33206655.",
+              "start": 57717,
+              "origin": "page"
+            },
+            {
+              "id": "p180",
+              "text": "â†‘ \"Ukraine ex-President Yanukovych's son 'drowns in lake'\". BBC News. 22 March 2015.\n\nâ†‘ Yanukovych junior perished. Ukrayinska Pravda. 22 March 2015",
+              "start": 58137,
+              "origin": "page"
+            },
+            {
+              "id": "p181",
+              "text": "â†‘ \"Trails - Great Baikal Trail | GBT\". Great Baikal Trail | GBT. Archived from the original on 27 March 2019. Retrieved 10 March 2019.",
+              "start": 58287,
+              "origin": "page"
+            },
+            {
+              "id": "p182",
+              "text": "â†‘ Kateb (17 December 2017). \"Đ¡Đ°Đ¼Ñ‹Đ¹ Ñ‚ĐµĐ¿Đ»Ñ‹Đ¹ Đ·Đ°Đ»Đ¸Đ² Đ½Đ° Đ‘Đ°Đ¹ĐºĐ°Đ»Đµ â€“ Đ§Đ¸Đ²Ñ‹Ñ€ĐºÑƒĐ¹ÑĐºĐ¸Đ¹ Đ·Đ°Đ»Đ¸Đ² !\". ĐŸÑ€Đ¾ÑĐ¿ĐµĐºÑ‚ Đ¶ĐµĐ»Đ°Đ½Đ¸Đ¹. Archived from the original on 27 December 2017.",
+              "start": 58423,
+              "origin": "page"
+            },
+            {
+              "id": "p183",
+              "text": "â†‘ McGee, Rylin (17 April 2018). \"Ecotourism in Siberia: Development and Challenges on Olkhon Island\". GeoHistory. Retrieved 26 October 2019.",
+              "start": 58574,
+              "origin": "page"
+            },
+            {
+              "id": "p184",
+              "text": "â†‘ Kommersant (18 March 2015). \"Chinese tourists eager to visit Baikal\". Russia Beyond.\n\nâ†‘ \"Lake Baikal: Technical Diving in the Deepest Lake on Earth | X-Ray Mag\". xray-mag.com. 6 August 2021. Retrieved 29 October 2026.",
+              "start": 58716,
+              "origin": "page"
+            },
+            {
+              "id": "p185",
+              "text": "â†‘ Weinman, Steve; At (10 April 2026). \"14% deeper: Freediver Molchanov breaks own icy record\". Retrieved 29 October 2026.",
+              "start": 58937,
+              "origin": "page"
+            },
+            {
+              "id": "p186",
+              "text": "â†‘ \"Russian Scientists Ring the Alarm on Lake Baikal's Pollutants\". The Moscow Times. 1 April 2019. Retrieved 14 February 2021.",
+              "start": 59060,
+              "origin": "page"
+            },
+            {
+              "id": "p187",
+              "text": "â†‘ Stewart, John Massey. \"'The great lake is in great peril': Siberia's sacred sea, bigger than Belgium and older than any other lake, Baikal is threatened by pollution from industry and agriculture\". New Scientist. Retrieved 14 February 2021.",
+              "start": 59188,
+              "origin": "page"
+            },
+            {
+              "id": "p188",
+              "text": "1 2 \"World's deepest lake crippled by putrid algae, poaching and pollution\". The Guardian. Agence France-Presse. 19 October 2017. ISSN 0261-3077. Retrieved 17 December 2019.",
+              "start": 59432,
+              "origin": "page"
+            },
+            {
+              "id": "p189",
+              "text": "â†‘ Brown, Kate Pride (2018). Saving the Sacred Sea: The Power of Civil Society in an Age of Authoritarianism and Globalization. Oxford University Press. ISBN 978-0-19-066094-9.",
+              "start": 59607,
+              "origin": "page"
+            },
+            {
+              "id": "p190",
+              "text": "â†‘ Sobisevich, A. V.; Snytko, V. A. (2018). \"Some aspects of nature protection in the scientific heritage of academician Innokentiy Gerasimov\" (PDF). Acta Geographica Silesiana. 29 (1): 55â€“60.",
+              "start": 59784,
+              "origin": "page"
+            },
+            {
+              "id": "p191",
+              "text": "â†‘ Parfitt, Tom (12 November 2008). \"Russia Water Pollution\". The Guardian. London. Retrieved 2 January 2012.\n\nâ†‘ \"Sacred Land Film Project, Lake Baikal\". Sacredland.org. Retrieved 2 January 2012.",
+              "start": 59977,
+              "origin": "page"
+            },
+            {
+              "id": "p192",
+              "text": "â†‘ Clifford J. Levy (11 September 2010). \"Russia Uses Microsoft to Suppress Dissent\". International Herald Tribune. Retrieved 10 December 2011.",
+              "start": 60173,
+              "origin": "page"
+            },
+            {
+              "id": "p193",
+              "text": "â†‘ \"Russians Debate Fate of Lake: Jobs Or Environment?\". Npr.org. 10 May 2010. Retrieved 2 January 2012.\n\nâ†‘ Nemtsova, Anna (30 November 2013). \"Tide of discontent sweeps through Russia's struggling 'rust belt'\". NBC News.",
+              "start": 60317,
+              "origin": "page"
+            },
+            {
+              "id": "p194",
+              "text": "â†‘ Panin, Alexander (13 October 2013). \"Polluting Baikal Paper Mill Finally Shuts Down\". The Moscow Times. Retrieved 13 August 2022.",
+              "start": 60539,
+              "origin": "page"
+            },
+            {
+              "id": "p195",
+              "text": "â†‘ Khurshudyan, Isabelle (13 May 2021). \"This Siberian town lost everything when the mill closed. It's now struggling to find a future\". The Washington Post. Retrieved 13 August 2022.",
+              "start": 60672,
+              "origin": "page"
+            },
+            {
+              "id": "p196",
+              "text": "â†‘ \"Transneft\". Transneft. Archived from the original on 4 October 2006. Retrieved 21 October 2006.\n\nâ†‘ \"Baikal Environmental Wave\". baikalwave.eu.org. Archived from the original on 25 August 2006. Retrieved 21 October 2006.",
+              "start": 60856,
+              "origin": "page"
+            },
+            {
+              "id": "p197",
+              "text": "â†‘ \"Baikal pipeline\". baikal-pipe.net. Archived from the original on 23 July 2011. Retrieved 21 October 2006.\n\nâ†‘ \"The Right to Know: Irkutsk Citizens Want to be Consulted\". baikalwave.eu.org. Archived from the original on 11 July 2007. Retrieved 7 January 2007.",
+              "start": 61080,
+              "origin": "page"
+            },
+            {
+              "id": "p198",
+              "text": "â†‘ \"Đ¢ĐµĐ¼Đ°: (ENWL) Đ’Đ»Đ°ÑÑ‚Đ¸ Đ˜Ñ€ĐºÑƒÑ‚ÑĐºĐ¾Đ¹ Đ¾Đ±Đ». Đ²Ñ‹ÑÑ‚ÑƒĐ¿Đ¸Đ»Đ¸ Đ¿Ñ€Đ¾Ñ‚Đ¸Đ² Đ¿Ñ€Đ¾ĐºĐ»Đ°Đ´ĐºĐ¸ Đ½ĐµÑ„Ñ‚ĐµĐ¿Ñ€Đ¾Đ²Đ¾Đ´Đ° Đº Đ¢Đ¸Ñ…Đ¾Đ¼Ñƒ Đ¾ĐºĐµĐ°Đ½Ñƒ\". spb.ecology.net.ru. Retrieved 3 August 2007.{{cite web}}: CS1 maint: deprecated archival service (link)",
+              "start": 61342,
+              "origin": "page"
+            },
+            {
+              "id": "p199",
+              "text": "â†‘ \"Putin orders oil pipeline shifted\". BBC News. 26 April 2006. Retrieved 21 October 2006.\n\nâ†‘ \"Transneft charged with Siberia-Pacific pipeline construction\". BizTorg.ru. Retrieved 21 October 2006.",
+              "start": 61543,
+              "origin": "page"
+            },
+            {
+              "id": "p200",
+              "text": "â†‘ \"New route\". Transneft Press Center. Archived from the original on 4 October 2006. Retrieved 21 October 2006.\n\nâ†‘ \"Work starts on Russian pipeline\". BBC News. 28 April 2006. Retrieved 4 December 2007.",
+              "start": 61741,
+              "origin": "page"
+            },
+            {
+              "id": "p201",
+              "text": "1 2 3 \"Saving the Sacred Sea: Russian nuclear plant threatens ancient lake\". Newint.org. 2 May 2008. Archived from the original on 24 February 2021. Retrieved 2 January 2012.",
+              "start": 61944,
+              "origin": "page"
+            },
+            {
+              "id": "p202",
+              "text": "â†‘ \"The International Uranium Enrichment Center | JSC IUEC\". eng.iuec.ru. Retrieved 19 June 2018.\n\nâ†‘ \"Siberian Authorities Halt Construction of Lake Baikal Bottling Plant After Backlash\". themoscowtimes.com. 15 March 2019.",
+              "start": 62120,
+              "origin": "page"
+            },
+            {
+              "id": "p203",
+              "text": "â†‘ \"StephenMBland\". StephenMBland.\n\nâ†‘ Russia's Baikal, Biggest Lake in the World, 'Becoming a Swamp'. 8 September 2014 19:35. The Moscow Times.",
+              "start": 62343,
+              "origin": "page"
+            },
+            {
+              "id": "p204",
+              "text": "â†‘ Atkinson, T. W. (1861). Travels in the Regions of the Upper and Lower Amoor. Hurst and Blackett. p. 385.\n\nâ†‘ \"The Glorious Sea, Sacred Baikal\". Karaoke.ru. Retrieved 2 January 2012.",
+              "start": 62487,
+              "origin": "page"
+            },
+            {
+              "id": "p205",
+              "text": "â†‘ Â«ĐŸĐ¾ Đ´Đ¸ĐºĐ¸Đ¼ ÑÑ‚ĐµĐ¿ÑĐ¼ Đ—Đ°Đ±Đ°Đ¹ĐºĐ°Đ»ÑŒÑÂ», Đ ÑƒÑĐ»Đ°Đ½Đ¾Đ²Đ° Đ›Đ¸Đ´Đ¸Ñ. karaoke.ru (in Russian)\n\nâ†‘ \"Spotify\". open.spotify.com. Retrieved 18 August 2026.",
+              "start": 62671,
+              "origin": "page"
+            },
+            {
+              "id": "p206",
+              "text": "Henschel, Detlev. Kayak Adventure in Siberia: The first solo circumnavigation of Lake Baikal. Dr. Detlev Henschel. ISBN 978-3-7394-8793-9.",
+              "start": 62803,
+              "origin": "page"
+            },
+            {
+              "id": "p207",
+              "text": "Thubron, Colin (2009). In Siberia. Harper Collins. ISBN 978-0-06-186292-2.\n\nLeonid Borodin (1988), Year of Miracle And Grief, Quartet Books ISBN 978-0704300866",
+              "start": 62943,
+              "origin": "page"
+            },
+            {
+              "id": "p208",
+              "text": "Martin Cruz Smith (2019), Siberian Dilemma, Simon & Schuster ISBN 9781439140253\n\nBaynes, T. S., ed. (1878). \"Baikal\" . EncyclopĂ¦dia Britannica. Vol. III (9th ed.). New York: Charles Scribner's Sons. p. 241.",
+              "start": 63104,
+              "origin": "page"
+            },
+            {
+              "id": "p209",
+              "text": "Kropotkin, Peter Alexeivitch; Bealby, John Thomas (1911). \"Baikal\" . EncyclopĂ¦dia Britannica. Vol. 3 (11th ed.). pp. 215â€“216.",
+              "start": 63312,
+              "origin": "page"
+            },
+            {
+              "id": "p210",
+              "text": "Kulikova, N. N.; Mekhanikova, I. V.; Chebykin, E. P.; Vodneva, E. V.; Timoshkin, O. A.; Suturin, A. N. (May 2017). \"Chemical element composition and amphipod concentration function in Baikal littoral zone\". Water Resources. 44 (3): 497â€“511. Bibcode:2017WRes...44..497K. doi:10.1134/S0097807817030125.",
+              "start": 63439,
+              "origin": "page"
+            },
+            {
+              "id": "p211",
+              "text": "Lake Baikal Ice Formations in Photos\n\nLake Baikal on Vimeo",
+              "start": 63741,
+              "origin": "page"
+            }
+          ],
+          "outcome": "does_not_address",
           "quote": null
         }
       ],
       "verdict": "insufficient_evidence",
       "reasonCodes": [
-        "CITATION_NOT_FOUND"
+        "SOURCE_DOES_NOT_ADDRESS"
       ]
     },
     {
       "id": "claim-2",
-      "text": "Its water level has risen by about 8 centimetres per decade since 1960",
+      "text": "A 2015 Nature review described how deep learning finds structure in large data sets using backpropagation",
       "span": {
-        "start": 84,
-        "end": 154
+        "start": 50,
+        "end": 155
       },
       "checkable": true,
       "topic": "unclear",
@@ -59,16 +1326,16 @@
         {
           "id": "claim-2-c2",
           "raw": "[2]",
-          "url": "https://journal.example.org/articles/veridian-levels",
-          "doi": null,
+          "url": "https://doi.org/10.1038/nature14539",
+          "doi": "10.1038/nature14539",
           "fetch": {
-            "status": "not_found",
-            "httpStatus": null,
-            "finalUrl": "https://journal.example.org/articles/veridian-levels",
-            "detail": "dns_not_found"
+            "status": "unsupported_content",
+            "httpStatus": 200,
+            "finalUrl": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnature14539&code=4a522ccb-14a0-4647-8941-58d089fee151",
+            "detail": "little_text_extracted"
           },
           "source": {
-            "domain": "journal.example.org",
+            "domain": "idp.nature.com",
             "tier": "unrated",
             "tierStatus": "none",
             "ratedBy": null,
@@ -77,21 +1344,21 @@
             "signals": []
           },
           "passages": [],
-          "outcome": "citation_not_found",
+          "outcome": "not_accessible",
           "quote": null
         }
       ],
       "verdict": "insufficient_evidence",
       "reasonCodes": [
-        "CITATION_NOT_FOUND"
+        "SOURCE_NOT_ACCESSIBLE"
       ]
     },
     {
       "id": "claim-3",
-      "text": "Local tourism supports roughly 30,000 jobs",
+      "text": "The Transformer architecture relies entirely on attention, dispensing with recurrence and convolutions",
       "span": {
-        "start": 160,
-        "end": 202
+        "start": 161,
+        "end": 263
       },
       "checkable": true,
       "topic": "unclear",
@@ -100,16 +1367,57 @@
         {
           "id": "claim-3-c3",
           "raw": "[3]",
-          "url": "https://blog.example.com/veridian-jobs",
+          "url": "https://arxiv.org/pdf/1706.03762",
           "doi": null,
           "fetch": {
-            "status": "not_found",
-            "httpStatus": null,
-            "finalUrl": "https://blog.example.com/veridian-jobs",
-            "detail": "dns_not_found"
+            "status": "unsupported_content",
+            "httpStatus": 200,
+            "finalUrl": "https://arxiv.org/pdf/1706.03762",
+            "detail": "pdf"
           },
           "source": {
-            "domain": "blog.example.com",
+            "domain": "arxiv.org",
+            "tier": "unrated",
+            "tierStatus": "none",
+            "ratedBy": null,
+            "category": null,
+            "topics": [],
+            "signals": []
+          },
+          "passages": [],
+          "outcome": "not_accessible",
+          "quote": null
+        }
+      ],
+      "verdict": "insufficient_evidence",
+      "reasonCodes": [
+        "SOURCE_NOT_ACCESSIBLE"
+      ]
+    },
+    {
+      "id": "claim-4",
+      "text": "A 2021 study found that octopuses can recognise individual humans after a single meeting",
+      "span": {
+        "start": 269,
+        "end": 357
+      },
+      "checkable": true,
+      "topic": "unclear",
+      "topicOverride": null,
+      "citations": [
+        {
+          "id": "claim-4-c4",
+          "raw": "[4]",
+          "url": "https://doi.org/10.9999/octopus-recognition-2021",
+          "doi": "10.9999/octopus-recognition-2021",
+          "fetch": {
+            "status": "not_found",
+            "httpStatus": 404,
+            "finalUrl": "https://doi.org/10.9999/octopus-recognition-2021",
+            "detail": "http_404"
+          },
+          "source": {
+            "domain": "doi.org",
             "tier": "unrated",
             "tierStatus": "none",
             "ratedBy": null,
@@ -128,33 +1436,44 @@
       ]
     },
     {
-      "id": "claim-4",
-      "text": "Many visitors consider it the most beautiful lake in the region.",
-      "span": {
-        "start": 208,
-        "end": 272
-      },
-      "checkable": false,
-      "topic": "unclear",
-      "topicOverride": null,
-      "citations": [],
-      "verdict": "not_checkable",
-      "reasonCodes": []
-    },
-    {
       "id": "claim-5",
-      "text": "Fishing quotas were abolished in 2015.",
+      "text": "The Wikipedia article on this topic was published in 2010",
       "span": {
-        "start": 273,
-        "end": 311
+        "start": 363,
+        "end": 420
       },
       "checkable": true,
       "topic": "unclear",
       "topicOverride": null,
-      "citations": [],
+      "citations": [
+        {
+          "id": "claim-5-c5",
+          "raw": "[5]",
+          "url": "https://en.wikipedia.org/wiki/This_page_does_not_exist_zzz",
+          "doi": null,
+          "fetch": {
+            "status": "not_found",
+            "httpStatus": 404,
+            "finalUrl": "https://en.wikipedia.org/wiki/This_page_does_not_exist_zzz",
+            "detail": "http_404"
+          },
+          "source": {
+            "domain": "en.wikipedia.org",
+            "tier": "unrated",
+            "tierStatus": "none",
+            "ratedBy": null,
+            "category": null,
+            "topics": [],
+            "signals": []
+          },
+          "passages": [],
+          "outcome": "citation_not_found",
+          "quote": null
+        }
+      ],
       "verdict": "insufficient_evidence",
       "reasonCodes": [
-        "NO_CITATION"
+        "CITATION_NOT_FOUND"
       ]
     }
   ],
@@ -163,10 +1482,10 @@
       "supported": 0,
       "contradicted": 0,
       "mixed": 0,
-      "insufficient_evidence": 4,
-      "not_checkable": 1
+      "insufficient_evidence": 5,
+      "not_checkable": 0
     },
-    "text": "5 claims checked: 4 insufficient evidence, 1 not checkable."
+    "text": "5 claims checked: 5 insufficient evidence."
   },
   "meta": {
     "schemaVersion": 1,
