@@ -1,9 +1,8 @@
-// Provider: Anthropic by default; VERIFIER_PROVIDER=gemini uses GEMINI_API_KEY + VERIFIER_MODEL.
-// Usage: ANTHROPIC_API_KEY=... npx tsx pipeline/cli.ts path/to/answer.txt > report.json
-// Needs network access and an API key; not exercised by the unit tests.
+// Gemini is the active provider for the MVP. The Anthropic adapter is retained but not wired in.
+// Usage: GEMINI_API_KEY=... npx tsx pipeline/cli.ts path/to/answer.txt > report.json
+// Needs network access and a Gemini API key; not exercised by the unit tests.
 import { readFileSync } from 'node:fs';
 import { PipelineError } from './errors';
-import { anthropicLlm } from './llm';
 import { geminiLlm } from './llm.gemini';
 import { CitationRetriever } from './retrieve/citationRetriever';
 import { runPipeline } from './run';
@@ -14,7 +13,7 @@ if (!file) {
   process.exit(2);
 }
 try {
-  const report = await runPipeline(readFileSync(file, 'utf8'), { llm: process.env.VERIFIER_PROVIDER === 'gemini' ? geminiLlm() : anthropicLlm(), retriever: new CitationRetriever() });
+  const report = await runPipeline(readFileSync(file, 'utf8'), { llm: geminiLlm(), retriever: new CitationRetriever() });
   console.log(JSON.stringify(report, null, 2));
 } catch (e) {
   if (e instanceof PipelineError) {

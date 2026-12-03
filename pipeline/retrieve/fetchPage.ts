@@ -30,6 +30,34 @@ export interface FetchPageOptions {
 }
 
 const MIN_TEXT_CHARS = 400;
+const PERIPHERAL_SELECTORS = [
+  'nav',
+  'footer',
+  'aside',
+  'form',
+  '[role="navigation"]',
+  '[role="contentinfo"]',
+  '.mw-references-wrap',
+  '.reflist',
+  '.references',
+  '.reference-list',
+  '.citation-list',
+  '.navbox',
+  '.vertical-navbox',
+  '.sistersitebox',
+  '.portal',
+  '.catlinks',
+  '.mw-editsection',
+  '.mw-cite-backlink',
+  '.printfooter',
+  '.metadata',
+  '.toc',
+  'sup.reference',
+  'sup.citation',
+  'ol.references',
+  'ul.references',
+].join(',');
+const NON_ARTICLE_SECTION_RE = /^(?:references|notes|further reading|bibliography|works cited|sources|external links|see also)$/i;
 const PAYWALL_RE = /(subscribe to (?:continue|read|unlock)|sign in to (?:read|continue)|log in to (?:read|continue)|create (?:a free )?account to (?:read|continue)|already a subscriber|"isAccessibleForFree"\s*:\s*"?false)/i;
 const EMPTY_META: PageMeta = { title: null, authors: [], publishedAt: null };
 const defaultCache = new Map<string, { at: number; value: PageResult }>();
@@ -101,8 +129,37 @@ function readMeta(doc: Document): PageMeta {
   return { title, authors, publishedAt };
 }
 
+function removePeripheralContent(root: HTMLElement): void {
+  root.querySelectorAll(PERIPHERAL_SELECTORS).forEach((el) => el.remove());
+
+  // Readability can retain end-matter headings with their lists. Remove those sections
+  // without relying on publisher-specific class names.
+  const headings = [...root.querySelectorAll('h2,h3,h4,h5,h6')];
+  for (const heading of headings) {
+    if (!NON_ARTICLE_SECTION_RE.test(normalize(heading.textContent ?? ''))) continue;
+    const section = heading.closest('section');
+    if (section && section !== root && section.parentElement) {
+      section.remove();
+      continue;
+    }
+
+    const level = Number(heading.tagName.slice(1));
+    let sibling = heading.nextElementSibling;
+    heading.remove();
+    while (sibling) {
+      const next = sibling.nextElementSibling;
+      const boundary = sibling.matches('h2,h3,h4,h5,h6') ? sibling : sibling.querySelector('h2,h3,h4,h5,h6');
+      const siblingLevel = boundary ? Number(boundary.tagName.slice(1)) : null;
+      if (siblingLevel !== null && siblingLevel <= level) break;
+      sibling.remove();
+      sibling = next;
+    }
+  }
+}
+
 function blocksToText(contentHtml: string): string {
   const d = new JSDOM(`<body>${contentHtml}</body>`, { virtualConsole: new VirtualConsole() }).window.document;
+  removePeripheralContent(d.body);
   const sel = 'p,li,h1,h2,h3,h4,h5,h6,blockquote,pre,td,th,figcaption';
   const out: string[] = [];
   d.querySelectorAll(sel).forEach((el) => {
@@ -119,7 +176,7 @@ export function extractHtml(html: string, url: string): { text: string; meta: Pa
   const meta = readMeta(doc);
   const paywallHint = PAYWALL_RE.test(html);
   const article = new Readability(doc.cloneNode(true) as Document).parse();
-  const text = article?.content ? blocksToText(article.content) : normalize(doc.body?.textContent ?? '');
+  const text = blocksToText(article?.content ?? doc.body?.innerHTML ?? '');
   return { text, meta, paywallHint };
 }
 

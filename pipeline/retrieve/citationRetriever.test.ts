@@ -31,7 +31,8 @@ const work = (abstract: string | null) => ({
 describe('lookupCrossref / checkHandle', () => {
   it('parses a Crossref record, strips JATS from the abstract, and sends a polite user agent', async () => {
     let ua = '';
-    const fetchImpl = (async (_u: string, init: RequestInit) => {
+    const fetchImpl = (async (u: string, init: RequestInit) => {
+      expect(u).toBe('https://api.crossref.org/works/10.1%2Fx');
       ua = (init.headers as Record<string, string>)['user-agent']!;
       return json({
         message: {
@@ -57,11 +58,28 @@ describe('lookupCrossref / checkHandle', () => {
     expect(await lookupCrossref('10.1/x', { fetchImpl: (async () => json({}, 404)) as unknown as typeof fetch })).toEqual({ kind: 'not_found' });
     expect(await lookupCrossref('10.1/x', { fetchImpl: (async () => json({}, 500)) as unknown as typeof fetch })).toMatchObject({ kind: 'error' });
   });
+  it('rejects malformed Crossref JSON instead of consuming unvalidated fields', async () => {
+    const malformed = await lookupCrossref('10.1/x', { fetchImpl: (async () => json({ message: { title: 'not-an-array' } })) as unknown as typeof fetch });
+    expect(malformed).toEqual({ kind: 'error', detail: 'crossref_invalid_response' });
+  });
+
+  it('reports Crossref timeout as an error and Handle timeout as unknown', async () => {
+    const slow = ((_url: string, init?: RequestInit) => new Promise<Response>((_resolve, reject) => {
+      init?.signal?.addEventListener('abort', () => reject(Object.assign(new Error('aborted'), { name: 'AbortError' })));
+    })) as unknown as typeof fetch;
+
+    expect(await lookupCrossref('10.1/x', { fetchImpl: slow, timeoutMs: 10 })).toEqual({ kind: 'error', detail: 'crossref_timeout' });
+    expect(await checkHandle('10.1/x', { fetchImpl: slow, timeoutMs: 10 })).toBe('unknown');
+  });
+
   it('handle API codes', async () => {
     const mk = (body: unknown, status = 200) => ({ fetchImpl: (async () => json(body, status)) as unknown as typeof fetch });
     expect(await checkHandle('10.1/x', mk({ responseCode: 1 }))).toBe('exists');
+    expect(await checkHandle('10.1/x', mk({ responseCode: 200 }))).toBe('exists');
     expect(await checkHandle('10.1/x', mk({ responseCode: 100 }, 404))).toBe('not_found');
-    expect(await checkHandle('10.1/x', mk({}, 502))).toBe('unknown');
+    expect(await checkHandle('10.1/x', mk({ responseCode: 2 }, 500))).toBe('unknown');
+    expect(await checkHandle('10.1/x', mk({ responseCode: 100 }, 200))).toBe('unknown');
+    expect(await checkHandle('10.1/x', mk({ message: 'not a Handle response' }, 404))).toBe('unknown');
   });
 });
 
@@ -134,6 +152,16 @@ describe('CitationRetriever', () => {
     });
     const d = await r.retrieve({ url: null, doi: '10.1/x' });
     expect(d.fetch).toMatchObject({ status: 'network_error', detail: 'doi_registered_landing_page_missing' });
+  });
+
+  it('DOI Handle responseCode 200 means the DOI exists even without record values', async () => {
+    const r = new CitationRetriever({
+      lookupCrossref: async () => ({ kind: 'not_found' }) as CrossrefResult,
+      checkHandle: async () => 'exists',
+      fetchPage: async () => okPage(text),
+    });
+    const d = await r.retrieve({ url: null, doi: '10.1/registered-without-values' });
+    expect(d.fetch.status).toBe('ok');
   });
 
   it('Crossref being down does not make a DOI look fake', async () => {

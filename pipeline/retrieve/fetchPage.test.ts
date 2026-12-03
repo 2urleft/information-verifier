@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { fetchPage, isBlockedHost, type FetchPageOptions } from './fetchPage';
+import { extractHtml, fetchPage, isBlockedHost, type FetchPageOptions } from './fetchPage';
 
 const longBody = Array.from({ length: 12 }, (_, i) => `<p>Paragraph ${i} describes the lake in useful detail, with plenty of words so that the extractor keeps it.</p>`).join('');
 const html = (extra = '', body = longBody) =>
@@ -32,6 +32,25 @@ describe('fetchPage', () => {
     expect(r.text).toContain('Paragraph 3 describes the lake');
     expect(r.text).not.toContain('menu');
     expect(r.meta).toMatchObject({ title: 'Veridian report', authors: ['A. Researcher'], publishedAt: '2021-05-04' });
+  });
+
+  it('removes navigation, citation markers, bibliography and end-matter from article text', () => {
+    const body = [
+      '<p>' + 'Lake Baikal is a deep freshwater lake. '.repeat(18) + '</p>',
+      '<sup class="reference"><a href="#cite_note-1">[1]</a></sup>',
+      '<nav><p>Navigation noise that must not be included. '.repeat(8) + '</p></nav>',
+      '<h2>References</h2><ol class="references"><li>' + 'Bibliography noise that is not article evidence. '.repeat(10) + '</li></ol>',
+      '<h2>Further reading</h2><ul><li>' + 'Recommended book list noise. '.repeat(8) + '</li></ul>',
+      '<footer><p>Footer noise that must not be included. '.repeat(8) + '</p></footer>',
+    ].join('');
+    const result = extractHtml(html('', body), 'https://en.wikipedia.org/wiki/Lake_Baikal');
+
+    expect(result.text).toContain('Lake Baikal is a deep freshwater lake.');
+    expect(result.text).not.toContain('Navigation noise');
+    expect(result.text).not.toContain('Bibliography noise');
+    expect(result.text).not.toContain('Recommended book list');
+    expect(result.text).not.toContain('Footer noise');
+    expect(result.text).not.toContain('[1]');
   });
 
   it('reads author and date from JSON-LD', async () => {

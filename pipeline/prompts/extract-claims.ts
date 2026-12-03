@@ -10,6 +10,7 @@ Output JSON only, with no commentary and no code fences:
 {"claims":[{"text":"...","checkable":true}]}
 
 Rules:
+0. Be conservative and consistent. Extract only explicit statements; do not infer missing facts or split a sentence unless each resulting claim is independently checkable.
 1. "text" MUST be copied character for character from the input, as one contiguous span. Do not paraphrase, fix typos, reorder words, or change punctuation.
 2. Leave out citation markers such as [1] and URLs when they sit at the end of a sentence. Copy only the words of the claim.
 3. One claim is one statement that could be checked against a source: a number, date, event, attribution, or a factual or causal assertion. If a sentence holds independent claims that can be separated as contiguous spans, return them separately. Otherwise keep the whole sentence as one claim.

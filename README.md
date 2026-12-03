@@ -1,15 +1,17 @@
 # Information Verifier: T-01 to T-05
 
-Status at end of Day 1, H1-H4 (Track P). Typecheck clean, 91 unit tests passing. Nothing here has been run
-against the live network or the live Anthropic API (see "Not verified yet").
+Status: Track P prototype covering T-01 to T-05. Gemini is the active MVP LLM provider; the Anthropic adapter is retained but not wired into the CLI. Unit-test and typecheck status must be confirmed in the current environment before review.
 
 ## Setup
     npm install
     npm run typecheck && npm test
     npm run fixtures            # regenerates schemas/fixtures/workspace.sample.json
-    ANTHROPIC_API_KEY=... VERIFIER_CONTACT_EMAIL=you@example.org npx tsx pipeline/cli.ts answer.txt > report.json
+    # PowerShell
+    $env:GEMINI_API_KEY = "your-gemini-api-key"
+    $env:VERIFIER_CONTACT_EMAIL = "you@example.org"
+    npx tsx pipeline/cli.ts answer.txt > report.json  # VERIFIER_MODEL defaults to gemini-3.8-flash
 
-Dependencies: zod 3.x, jsdom, @mozilla/readability, @anthropic-ai/sdk. Dev: typescript, vitest, tsx.
+Dependencies: zod 3.x, jsdom, @mozilla/readability, @google/genai. The @anthropic-ai/sdk dependency and adapter are retained but inactive for the MVP. Dev: typescript, vitest, tsx.
 
 ## Layout and ownership
 | Path | Owner | What |
@@ -55,5 +57,5 @@ Dependencies: zod 3.x, jsdom, @mozilla/readability, @anthropic-ai/sdk. Dev: type
 
 ## Not verified yet (needs your network and keys)
 - Live calls: Crossref `/works/{doi}` (`updated-by` field name), doi.org `/api/handles/{doi}`, real pages through Readability.
-- `pipeline/llm.ts` against the Anthropic API. The installed SDK's types do not accept `temperature`, so none is set. Check the default model string (`VERIFIER_MODEL` overrides it).
+- `pipeline/llm.gemini.ts` against the live Gemini API using `GEMINI_API_KEY`. The CLI uses Gemini at temperature 0.1; `VERIFIER_MODEL` overrides the default `gemini-3.8-flash`.
 - Quality of claim extraction on real AI answers. Run the CLI on 5 to 10 real answers and read the claim spans and links by hand before trusting it.
